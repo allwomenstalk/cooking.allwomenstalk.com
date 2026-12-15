@@ -3,7 +3,7 @@ title: "Exploring the Secrets of Venetian Easter Feasts..."
 description: "Discovering the Flavors of Venetian Culinary Arts; A Delight for All Senses: The Venetian Alpago Lamb; Celebrating Togetherness Around the Table"
 url: "https://cooking.allwomenstalk.com/savoring-easter-in-venice-at-aman-venice/"
 category: "cooking"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Exploring the Secrets of Venetian Easter Feasts...

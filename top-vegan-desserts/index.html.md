@@ -3,7 +3,7 @@ title: "7 Top Vegan Desserts ..."
 description: "Chocolate Cake; Lemon Cake; Brownies; Banana Brûlée; Poached Peaches"
 url: "https://cooking.allwomenstalk.com/top-vegan-desserts/"
 category: "cooking"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Top Vegan Desserts ...

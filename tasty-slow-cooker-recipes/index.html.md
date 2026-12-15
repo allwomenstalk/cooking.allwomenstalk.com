@@ -3,7 +3,7 @@ title: "7 Tasty Slow-Cooker Recipes ..."
 description: "Jimmy Fallon's Crock-Pot Chili: Famous Slow-Cooker Recipes...; Burgundy Beef Stew: Heart Warming Slower-Cooker Recipes..."
 url: "https://cooking.allwomenstalk.com/tasty-slow-cooker-recipes/"
 category: "cooking"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 7 Tasty Slow\-Cooker Recipes ...
