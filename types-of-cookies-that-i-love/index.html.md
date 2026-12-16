@@ -3,7 +3,7 @@ title: "7 Types of Cookies That I Love ..."
 description: "Black & White Cookies; Sugar Cookies; Lemon Cookies; No-Bake Cookies; French Macarons"
 url: "https://cooking.allwomenstalk.com/types-of-cookies-that-i-love/"
 category: "cooking"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Types of Cookies That I Love ...

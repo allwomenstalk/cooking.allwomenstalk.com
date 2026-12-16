@@ -3,7 +3,7 @@ title: "What Happens When Texture Meets Taste at Petrossian NYC..."
 description: "The Origin of Elegance: Petrossian’s Ossetra Caviar; Chef Bryan Noury’s Creative Canvas; An Intersection of Texture and Taste"
 url: "https://cooking.allwomenstalk.com/the-culinary-art-of-petrossian-nyc-a-gastronomic-legacy/"
 category: "cooking"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # What Happens When Texture Meets Taste at Petrossian NYC...

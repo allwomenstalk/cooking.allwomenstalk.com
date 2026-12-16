@@ -3,7 +3,7 @@ title: "8 Low Carb Vegan Veg out Recipes ..."
 description: "Raw Ice Cream; Spinach Delight; Tomato Treats; Guacamole and Veggies; Pineapple"
 url: "https://cooking.allwomenstalk.com/low-carb-vegan-veg-out-recipes/"
 category: "cooking"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 8 Low Carb Vegan Veg out Recipes ...

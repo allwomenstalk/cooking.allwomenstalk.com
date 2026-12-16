@@ -3,7 +3,7 @@ title: "7 Yummy Candies ..."
 description: "Gummy Bears; Twizzlers; Lemon Drops; Gum Balls; Twix"
 url: "https://cooking.allwomenstalk.com/yummy-candies/"
 category: "cooking"
-last_updated: "2026-12-15"
+last_updated: "2026-12-16"
 ---
 
 # 7 Yummy Candies ...
