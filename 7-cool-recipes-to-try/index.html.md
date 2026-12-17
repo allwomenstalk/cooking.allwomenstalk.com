@@ -3,7 +3,7 @@ title: "7 Cool Recipes to Try ..."
 description: "Cinnamon Chips with Fruit Salsa; Pecans with Curry Powder; Turkey Spirals with Asparagus; Chicken and Cheese Turnovers"
 url: "https://cooking.allwomenstalk.com/7-cool-recipes-to-try/"
 category: "cooking"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 7 Cool Recipes to Try ...

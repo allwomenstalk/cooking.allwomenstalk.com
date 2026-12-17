@@ -3,7 +3,7 @@ title: "8 Cookbooks from Iconic Female Chefs ..."
 description: "Elizabeth David; Julia Child; Delia Smith; Nigella Lawson; Ina Garten"
 url: "https://cooking.allwomenstalk.com/cookbooks-from-iconic-female-chefs/"
 category: "cooking"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 8 Cookbooks from Iconic Female Chefs ...

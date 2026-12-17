@@ -3,7 +3,7 @@ title: "8 Extraordinary Vegetable Recipes ..."
 description: "Sweet Potato Curry with Paneer; Asparagus Risotto; Artichoke Hearts in Cider; Layered Spinach Pancakes; Roasted Vegetables"
 url: "https://cooking.allwomenstalk.com/extraordinary-vegetable-recipes/"
 category: "cooking"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 8 Extraordinary Vegetable Recipes ...
@@ -74,15 +74,15 @@ Vegetables can make the centre of some fantastic recipes. I think many of us wer
 
 ## Related Posts
 
+- [food commercials tricks](https://food.allwomenstalk.com/tricks-advertisers-use-to-make-food-look-good/)
+- [best restaurants indian](https://food.allwomenstalk.com/awesome-indian-dishes-to-try-in-a-restaurant/)
 - [whats good on asparagus](https://food.allwomenstalk.com/fantastic-and-delicious-ways-to-use-asparagus/)
 - [upside down jalapeno cornbread joshua weissman](https://cooking.allwomenstalk.com/fabulous-bread-recipes-from-around-the-world/)
-- [food commercials tricks](https://food.allwomenstalk.com/tricks-advertisers-use-to-make-food-look-good/)
-- [problems with mrs dash](https://diet.allwomenstalk.com/extremely-delicious-low-sodium-recipes/)
-- [best restaurants indian](https://food.allwomenstalk.com/awesome-indian-dishes-to-try-in-a-restaurant/)
 - [teacher appreciation food ideas](https://food.allwomenstalk.com/easy-dinner-recipes-for-two-to-wow-your-man/)
-- [office potlucks](https://cooking.allwomenstalk.com/simple-and-tasty-dishes-for-office-potlucks/)
+- [problems with mrs dash](https://diet.allwomenstalk.com/extremely-delicious-low-sodium-recipes/)
 - [creative grilled cheese ideas](https://cooking.allwomenstalk.com/exciting-grilled-cheese-recipes/)
 - [skinny kitchen secrets](https://food.allwomenstalk.com/old-and-true-kitchen-secrets-worth-knowing/)
+- [office potlucks](https://cooking.allwomenstalk.com/simple-and-tasty-dishes-for-office-potlucks/)
 - [easy entre](https://food.allwomenstalk.com/delicious-and-easy-entrees/)
 - [7 Cool Recipes to Try ...](https://cooking.allwomenstalk.com/7-cool-recipes-to-try/)
 - [8 Low Carb Vegan Veg out Recipes ...](https://cooking.allwomenstalk.com/low-carb-vegan-veg-out-recipes/)

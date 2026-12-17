@@ -3,7 +3,7 @@ title: "8 Edible Bugs ..."
 description: "Tequila Worm; Baked Tarantula; Pregnant Crickets; Wichetty Grubs; Larvets"
 url: "https://cooking.allwomenstalk.com/8-edible-bugs/"
 category: "cooking"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 8 Edible Bugs ...

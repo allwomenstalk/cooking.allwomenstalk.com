@@ -3,7 +3,7 @@ title: "8 Delicious and Healthy Italian Foods Recipes ..."
 description: "Gnocchi with Zucchini and Brown Butter; Tomato-Basil Lasagna with Prosciutto; Tofu Parmigiana; Garden Minestrone; Spaghetti with Tuna and Tomato Sauce"
 url: "https://cooking.allwomenstalk.com/delicious-and-healthy-italian-foods-recipes/"
 category: "cooking"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 8 Delicious and Healthy Italian Foods Recipes ...
