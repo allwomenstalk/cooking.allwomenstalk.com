@@ -3,7 +3,7 @@ title: "I Tested 8 Classic Cake Recipes So You Don’t Have To"
 description: "Red Velvet; Boston Cream Pie; Nigella’s Butterscotch Layer Cake; Carrot Cake; Baked Vanilla Cheesecake"
 url: "https://cooking.allwomenstalk.com/8-cakes-that-will-blow-your-mind/"
 category: "cooking"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # I Tested 8 Classic Cake Recipes So You Don’t Have To

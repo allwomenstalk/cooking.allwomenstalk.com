@@ -3,7 +3,7 @@ title: "8 Easy Fast Snack Recipes: Quick Snack Ideas for Any Cravings"
 description: "Cheesy Chex Mix; Crunchy Chickpea Dish; Ritz Melts; Yogurt Treats; Sweet Cinnamon Chips"
 url: "https://cooking.allwomenstalk.com/delicious-quick-snack-recipes-to-try/"
 category: "cooking"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 8 Easy Fast Snack Recipes: Quick Snack Ideas for Any Cravings
