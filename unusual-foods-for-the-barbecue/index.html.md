@@ -1,12 +1,12 @@
 ---
-title: "7 Unusual Foods for the Barbecue ..."
-description: "Corn; Lettuce and Cabbage; Tomatoes; Potatoes; Shellfish"
+title: "7 Unusual Foods for the Barbecue"
+description: "Everyone loves a barbecue but grill too often and the same fayre of burgers and steaks gets a bit repetitive and maybe even a little unappealing after a…"
 url: "https://cooking.allwomenstalk.com/unusual-foods-for-the-barbecue/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Unusual Foods for the Barbecue ...
+# 7 Unusual Foods for the Barbecue
 
 Everyone loves a barbecue but grill too often and the same fayre of burgers and steaks gets a bit repetitive and maybe even a little unappealing after a while. Next time you fancy lighting the charcoal or firing up the grill, don’t stick to the traditional basics. The grill can be used for all sorts of meals and foods beyond the usual meat. For something unique and delicious that can be great when sharing a meal with friends and family, consider using these 7 unusual foods for the barbecue.
 
@@ -40,22 +40,20 @@ We’ve discovered you can grill vegetables, so why not fruit? This may sound li
 
 As you can see, meat is not the only thing you can put on the grill. There are many other things that can turn an ordinary barbecue into something extraordinary and extra tasty. Try any of these unusual foods for the barbecue to wow friends and family at your next get together.
 
-Top image source: [kitzbuehelroyalspa.com](https://goo.gl/smvldx)
-
 ## Related Posts
 
+- [cookbooks for one person](https://cooking.allwomenstalk.com/essential-meals-for-one-cookbooks/)
+- [riche eye shadow vegas](https://cooking.allwomenstalk.com/great-lunch-ideas/)
 - [cooking couple goals in kitchen](https://cooking.allwomenstalk.com/cooking-tips-super-solutions-for-the-hopeless-cook/)
 - [scrumptious cat food](https://food.allwomenstalk.com/scrumptious-minute-meals/)
 - [appetizingly](https://food.allwomenstalk.com/appetizingly-spicy-curry-recipes/)
 - [casual fine dining meals](https://food.allwomenstalk.com/restaurant-tips-for-fine-dining-at-home/)
-- [riche eye shadow vegas](https://cooking.allwomenstalk.com/great-lunch-ideas/)
+- [homemade snacks for movie night](https://cooking.allwomenstalk.com/8-easy-recipes-for-movie-night/)
+- [bird forbidden to eat in france](https://cooking.allwomenstalk.com/7-most-exotic-delicacies-in-the-world/)
 - [loreal paris color riche le bottomless](https://cooking.allwomenstalk.com/7-delicious-easter-meal-ideas/)
 - [why is it called a sandwich](https://cooking.allwomenstalk.com/weird-sandwiches/)
-- [cookbooks for one person](https://cooking.allwomenstalk.com/essential-meals-for-one-cookbooks/)
-- [bird forbidden to eat in france](https://cooking.allwomenstalk.com/7-most-exotic-delicacies-in-the-world/)
-- [homemade snacks for movie night](https://cooking.allwomenstalk.com/8-easy-recipes-for-movie-night/)
-- [7 Tips for the Barbecue Beginner ...](https://cooking.allwomenstalk.com/tips-for-the-barbecue-beginner/)
-- [7 Great Menus' for the Grill ...](https://allwomenstalk.com/7-great-menus-for-the-grill/)
+- [7 Tips for the Barbecue Beginner](https://cooking.allwomenstalk.com/tips-for-the-barbecue-beginner/)
+- [7 Great Menus' for the Grill](https://allwomenstalk.com/7-great-menus-for-the-grill/)
 
 ## Site Information
 
