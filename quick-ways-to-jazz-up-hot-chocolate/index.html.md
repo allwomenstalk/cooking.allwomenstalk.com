@@ -3,7 +3,7 @@ title: "10 Quick Ways to Jazz up Hot Chocolate"
 description: "I thought some of you might be interested in some delicious but quick ways to jazz up hot chocolate."
 url: "https://cooking.allwomenstalk.com/quick-ways-to-jazz-up-hot-chocolate/"
 category: "cooking"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 10 Quick Ways to Jazz up Hot Chocolate
