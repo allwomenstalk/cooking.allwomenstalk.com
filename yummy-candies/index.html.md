@@ -1,12 +1,12 @@
 ---
-title: "7 Yummy Candies ..."
-description: "Gummy Bears; Twizzlers; Lemon Drops; Gum Balls; Twix"
+title: "7 Yummy Candies"
+description: "Yummy Candies are fun to talk about, but even more fun to eat! I love candy!"
 url: "https://cooking.allwomenstalk.com/yummy-candies/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Yummy Candies ...
+# 7 Yummy Candies
 
 **Yummy Candies** are fun to talk about, but even more fun to eat! I love candy! At my wedding, I had a huge table full of nothing but candy. I had every kind of **yummy candies** you could imagine on the candy bar, and it was all everyone raved about for weeks after! These are just a few of the **yummy candies** I had on there. I could hardly pick my favorites! I tried not to put too many chocolate candies on my list, because obviously everybody knows chocolates are some of the yummiest sweets! I hope you enjoy my list of **yummy candies**.
 
@@ -40,22 +40,20 @@ Jolly ranchers have always been my absolute favorite hard candy. My grandmother 
 
 I only have 7 **yummy candies** on my list, but there are so many more! These are just a few of my faves. Do you love these **yummy candies**? If not, which are YOUR favorite **yummy candies**? Please comment below and let me know!
 
-Top Image Source: [data.whicdn.com](http://data.whicdn.com/images/13428025/tumblr_lprsqnd2D01qhr0mho1_500_large.jpg)
-
 ## Related Posts
 
-- [7 Yummy Popcorn Flavors to Try ...](https://cooking.allwomenstalk.com/yummy-popcorn-flavors-to-try/)
-- [7 Organic Desserts to Indulge in ...](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
-- [7 Yummy Granolas ...](https://allwomenstalk.com/7-yummy-granolas/)
-- [7 Yummy Kitty Treats ...](https://allwomenstalk.com/7-yummy-kitty-treats/)
-- [7 Cold Treats to Enjoy ...](https://allwomenstalk.com/7-cold-treats-to-enjoy/)
-- [7 Yummy Coffee Drinks ...](https://allwomenstalk.com/7-yummy-coffee-drinks/)
-- [7 of My Favorite Candybars ...](https://allwomenstalk.com/7-of-my-favorite-candybars/)
-- [7 Yummy Christmas Treats ...](https://allwomenstalk.com/7-yummy-christmas-treats/)
-- [7 Winter Goodies You Must Try ...](https://allwomenstalk.com/7-winter-goodies-you-must-try/)
-- [Top 7 Chocolate Bars ...](https://allwomenstalk.com/top-chocolate-bars/)
-- [7 Wacky and Fun Things to Eat ...](https://food.allwomenstalk.com/wacky-and-fun-things-to-eat/)
-- [7 Awesome and Tasty Halloween Treats ...](https://food.allwomenstalk.com/awesome-and-tasty-halloween-treats/)
+- [7 Yummy Popcorn Flavors to Try](https://cooking.allwomenstalk.com/yummy-popcorn-flavors-to-try/)
+- [7 Organic Desserts to Indulge in](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
+- [7 Yummy Granolas](https://allwomenstalk.com/7-yummy-granolas/)
+- [7 Yummy Kitty Treats](https://allwomenstalk.com/7-yummy-kitty-treats/)
+- [7 Cold Treats to Enjoy](https://allwomenstalk.com/7-cold-treats-to-enjoy/)
+- [7 Yummy Coffee Drinks](https://allwomenstalk.com/7-yummy-coffee-drinks/)
+- [7 of My Favorite Candybars](https://allwomenstalk.com/7-of-my-favorite-candybars/)
+- [7 Yummy Christmas Treats](https://allwomenstalk.com/7-yummy-christmas-treats/)
+- [7 Winter Goodies You Must Try](https://allwomenstalk.com/7-winter-goodies-you-must-try/)
+- [Top 7 Chocolate Bars](https://allwomenstalk.com/top-chocolate-bars/)
+- [7 Wacky and Fun Things to Eat](https://food.allwomenstalk.com/wacky-and-fun-things-to-eat/)
+- [7 Awesome and Tasty Halloween Treats](https://food.allwomenstalk.com/awesome-and-tasty-halloween-treats/)
 
 ## Site Information
 
