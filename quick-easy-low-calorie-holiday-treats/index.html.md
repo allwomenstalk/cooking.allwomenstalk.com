@@ -1,12 +1,12 @@
 ---
-title: "9 Quick & Easy Low Calorie Holiday Treats ..."
-description: "Low Fat Bread Pudding; Skinny Chocolate Cookies; Pumpkin Mousse Pie; Strawberry Trifle; Chocolate Angel Food Cupcakes"
+title: "9 Quick & Easy Low Calorie Holiday Treats"
+description: "Low Calorie Holiday Treats are so fun to make!"
 url: "https://cooking.allwomenstalk.com/quick-easy-low-calorie-holiday-treats/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Quick & Easy Low Calorie Holiday Treats ...
+# 9 Quick & Easy Low Calorie Holiday Treats
 
 Low Calorie Holiday Treats are so fun to make! The holidays are right around the corner and if you’re looking for a way to keep trim – but still have the sweets, I got you! I – personally (or the Better Half ‘cause I actually suck at cooking … or boiling water in general) has actually cooked these and I gotta say, they are friggin’ awesome! So ladies, below, I’ve got low calorie holiday treats that will make your mouth water and your hips breathe a sigh of relief. So let’s kick this list of the top 9 low calorie holiday treats!
 
@@ -57,22 +57,20 @@ It's totally a myth that souffle is super hard to make. You just have to follow 
 
 Finding the right low calorie holiday treats for your next holiday party doesn't have to be work! In fact, these low calorie holiday treats are delicious, totally easy to make and will make a huge splash at your next holiday party! So ladies, what traditional desserts do you have at your holiday dinners?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/18696792)
-
 ## Related Posts
 
-- [8 Amazingly Low-Fat Desserts for Health-Conscious ...](https://diet.allwomenstalk.com/amazingly-low-fat-desserts-for-health-conscious-eaters/)
-- [9 Delightful and Easy-to-Make Desserts ...](https://food.allwomenstalk.com/delightful-and-easy-to-make-desserts/)
-- [8 Low-Fat Sweet Treats ...](https://allwomenstalk.com/8-low-fat-sweet-treats/)
-- [7 Low-Fat Salty Treats ...](https://allwomenstalk.com/7-low-fat-salty-treats/)
-- [7 Yummy Christmas Treats ...](https://allwomenstalk.com/7-yummy-christmas-treats/)
-- [9 Delicious Holiday Desserts ...](https://allwomenstalk.com/9-delicious-holiday-desserts/)
-- [7 Best Homemade Holiday Treats ...](https://allwomenstalk.com/7-best-homemade-holiday-treats/)
-- [7 Best Low Cal Treats ...](https://weightloss.allwomenstalk.com/best-low-cal-treats/)
-- [7 Low Calorie Fruit Dessert Recipes ...](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
-- [9 Delicious Fall Treats to Make ...](https://cooking.allwomenstalk.com/delicious-fall-treats-to-make/)
-- [7 Low-Calorie Cocktails to Enjoy This Holiday Seas...](https://diet.allwomenstalk.com/low-calorie-cocktails-to-enjoy-this-holiday-season/)
-- [9 Calorie Counts of Your Favorite Holiday Foods .....](https://diet.allwomenstalk.com/calorie-counts-of-your-favorite-holiday-foods/)
+- [8 Amazingly Low-Fat Desserts for Health-Conscious Eaters](https://diet.allwomenstalk.com/amazingly-low-fat-desserts-for-health-conscious-eaters/)
+- [9 Delightful and Easy-to-Make Desserts](https://food.allwomenstalk.com/delightful-and-easy-to-make-desserts/)
+- [8 Low-Fat Sweet Treats](https://allwomenstalk.com/8-low-fat-sweet-treats/)
+- [7 Low-Fat Salty Treats](https://allwomenstalk.com/7-low-fat-salty-treats/)
+- [7 Yummy Christmas Treats](https://allwomenstalk.com/7-yummy-christmas-treats/)
+- [9 Delicious Holiday Desserts](https://allwomenstalk.com/9-delicious-holiday-desserts/)
+- [7 Best Homemade Holiday Treats](https://allwomenstalk.com/7-best-homemade-holiday-treats/)
+- [7 Best Low Cal Treats](https://weightloss.allwomenstalk.com/best-low-cal-treats/)
+- [7 Low Calorie Fruit Dessert Recipes](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
+- [9 Delicious Fall Treats to Make](https://cooking.allwomenstalk.com/delicious-fall-treats-to-make/)
+- [7 Low-Calorie Cocktails to Enjoy This Holiday Season](https://diet.allwomenstalk.com/low-calorie-cocktails-to-enjoy-this-holiday-season/)
+- [9 Calorie Counts of Your Favorite Holiday Foods](https://diet.allwomenstalk.com/calorie-counts-of-your-favorite-holiday-foods/)
 
 ## Site Information
 
