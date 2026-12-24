@@ -1,12 +1,12 @@
 ---
-title: "7 Spices for Indian Cooking ..."
-description: "Haldi (Turmeric); Dhania Powder (Coriander Powder); Mirchi Powder (Dried Red Chili Powder); Jeera or Jeera Powder (Cumin Seeds or Its Powder)"
+title: "7 Spices for Indian Cooking"
+description: "There are fans of Indian food all around the world. Indian food is considered to be highly flavorful, aromatic and spicy."
 url: "https://cooking.allwomenstalk.com/7-spices-for-indian-cooking/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Spices for Indian Cooking ...
+# 7 Spices for Indian Cooking
 
 There are fans of Indian food all around the world. Indian food is considered to be highly flavorful, aromatic and spicy. The secret ingredients in every Indian dish that give it its distinct flavor and aroma are Indian spices. Here is a list of 7 spices for Indian cooking that are most commonly used.
 
@@ -40,22 +40,20 @@ No Indian curry would be complete without this delectable spice. Leaves of the c
 
 Of course, there are many other spices other than these 7 spices for Indian cooking, but these are the most common. Indian food is so varied from region to region that it utilizes over 100 different spices.
 
-Top image source: _celebritydietdoctor.com_
-
 ## Related Posts
 
-- [7 Cool Recipes to Try ...](https://cooking.allwomenstalk.com/7-cool-recipes-to-try/)
-- [7 Oils for Cooking ...](https://cooking.allwomenstalk.com/oils-for-cooking/)
-- [7 Appetizingly Spicy Curry Recipes ...](https://food.allwomenstalk.com/appetizingly-spicy-curry-recipes/)
-- [7 Spices to Keep in Your Rack ...](https://allwomenstalk.com/7-spices-to-keep-in-your-rack/)
-- [7 Soul Food Essentials ...](https://allwomenstalk.com/7-soul-food-essentials/)
-- [7 Ways Add More Flavor to Your Favorite Dishes ...](https://cooking.allwomenstalk.com/ways-add-more-flavor-to-your-favorite-dishes/)
-- [8 Awesome Indian Dishes to Try in a Restaurant ...](https://food.allwomenstalk.com/awesome-indian-dishes-to-try-in-a-restaurant/)
-- [7 Spice Blend Recipes to Try at Home ...](https://food.allwomenstalk.com/spice-blend-recipes-to-try-at-home/)
-- [7 Curative Culinary Herbs to Add to Your Favorite ...](https://food.allwomenstalk.com/curative-culinary-herbs-to-add-to-your-favorite-dishes/)
-- [7 Essential and Wonderful Spices for Winter Dishes...](https://food.allwomenstalk.com/essential-and-wonderful-spices-for-winter-dishes/)
-- [7 Mouth-Watering Recipes for Chutney ...](https://food.allwomenstalk.com/mouth-watering-recipes-for-chutney/)
-- [7 Ways to Enjoy Cooking like a True Chef ...](https://food.allwomenstalk.com/ways-to-enjoy-cooking-like-a-true-chef/)
+- [7 Cool Recipes to Try](https://cooking.allwomenstalk.com/7-cool-recipes-to-try/)
+- [7 Oils for Cooking](https://cooking.allwomenstalk.com/oils-for-cooking/)
+- [7 Appetizingly Spicy Curry Recipes](https://food.allwomenstalk.com/appetizingly-spicy-curry-recipes/)
+- [7 Spices to Keep in Your Rack](https://allwomenstalk.com/7-spices-to-keep-in-your-rack/)
+- [7 Soul Food Essentials](https://allwomenstalk.com/7-soul-food-essentials/)
+- [7 Ways Add More Flavor to Your Favorite Dishes](https://cooking.allwomenstalk.com/ways-add-more-flavor-to-your-favorite-dishes/)
+- [8 Awesome Indian Dishes to Try in a Restaurant](https://food.allwomenstalk.com/awesome-indian-dishes-to-try-in-a-restaurant/)
+- [7 Spice Blend Recipes to Try at Home](https://food.allwomenstalk.com/spice-blend-recipes-to-try-at-home/)
+- [7 Curative Culinary Herbs to Add to Your Favorite Dishes](https://food.allwomenstalk.com/curative-culinary-herbs-to-add-to-your-favorite-dishes/)
+- [7 Essential and Wonderful Spices for Winter Dishes](https://food.allwomenstalk.com/essential-and-wonderful-spices-for-winter-dishes/)
+- [7 Mouth-Watering Recipes for Chutney](https://food.allwomenstalk.com/mouth-watering-recipes-for-chutney/)
+- [7 Ways to Enjoy Cooking like a True Chef](https://food.allwomenstalk.com/ways-to-enjoy-cooking-like-a-true-chef/)
 
 ## Site Information
 
