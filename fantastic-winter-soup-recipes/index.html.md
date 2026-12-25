@@ -3,7 +3,7 @@ title: "9 Fantastic Winter Soup Recipes"
 description: "Winter Soup Recipes are coming up ladies!"
 url: "https://cooking.allwomenstalk.com/fantastic-winter-soup-recipes/"
 category: "cooking"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 ---
 
 # 9 Fantastic Winter Soup Recipes
