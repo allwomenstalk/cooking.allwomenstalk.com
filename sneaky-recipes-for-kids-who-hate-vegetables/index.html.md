@@ -1,12 +1,12 @@
 ---
-title: "8 Sneaky Recipes for Kids Who Hate Vegetables ..."
-description: "Mini Quiches; Chicken Noodle Soup; Vegetable Frankie; Sweet Potato Sticks; Bubble & Squeak Potato Cakes"
+title: "8 Sneaky Recipes for Kids Who Hate Vegetables"
+description: "Recipes for kids who hate vegetables often have to be rather sneaky."
 url: "https://cooking.allwomenstalk.com/sneaky-recipes-for-kids-who-hate-vegetables/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 8 Sneaky Recipes for Kids Who Hate Vegetables ...
+# 8 Sneaky Recipes for Kids Who Hate Vegetables
 
 **Recipes for kids** who hate vegetables often have to be rather sneaky. Kids often decide that they don´t like something that they haven´t tried – or they don´t like a particular vegetable this week. So parents have to be smart when making kids´ recipes and meals.So here are some recipes for kids that will help you get those vitamin-packed veggies down them ….
 
@@ -76,18 +76,18 @@ Many children can be fussy about food, but with a bit of ingenuity, you can hide
 
 ## Related Posts
 
-- [recipes using lots of vegetables](https://cooking.allwomenstalk.com/extraordinary-vegetable-recipes/)
-- [baked potato fillers](https://cooking.allwomenstalk.com/fantastic-fillings-for-jacket-potatoes/)
-- [easy entre](https://food.allwomenstalk.com/delicious-and-easy-entrees/)
 - [hostess menu](https://food.allwomenstalk.com/top-menu-planning-tips-every-hostess-should-know/)
-- [food commercials tricks](https://food.allwomenstalk.com/tricks-advertisers-use-to-make-food-look-good/)
 - [scrumptious steak](https://cooking.allwomenstalk.com/scrumptious-stir-fry-recipes/)
-- [non vegan water](https://cooking.allwomenstalk.com/great-vegan-recipes-for-non-vegans-to-try/)
-- [blog english moroccan](https://allwomenstalk.com/wonderfully-mouthwatering-moroccan-food-blogs/)
-- [scrumptious in spanish](https://allwomenstalk.com/wonderfully-scrumptious-spanish-cooking-blogs/)
 - [easy ways to cook meat](https://cooking.allwomenstalk.com/scrumptious-ways-to-cook-red-meat/)
-- [8 Scrumptious Recipes for Beginner Vegetarians ...](https://food.allwomenstalk.com/scrumptious-recipes-for-beginner-vegetarians/)
-- [8 Veggies to Serve Your Child ...](https://allwomenstalk.com/8-veggies-to-serve-your-child/)
+- [baked potato fillers](https://cooking.allwomenstalk.com/fantastic-fillings-for-jacket-potatoes/)
+- [scrumptious in spanish](https://allwomenstalk.com/wonderfully-scrumptious-spanish-cooking-blogs/)
+- [blog english moroccan](https://allwomenstalk.com/wonderfully-mouthwatering-moroccan-food-blogs/)
+- [non vegan water](https://cooking.allwomenstalk.com/great-vegan-recipes-for-non-vegans-to-try/)
+- [recipes using lots of vegetables](https://cooking.allwomenstalk.com/extraordinary-vegetable-recipes/)
+- [easy entre](https://food.allwomenstalk.com/delicious-and-easy-entrees/)
+- [food commercials tricks](https://food.allwomenstalk.com/tricks-advertisers-use-to-make-food-look-good/)
+- [8 Scrumptious Recipes for Beginner Vegetarians](https://food.allwomenstalk.com/scrumptious-recipes-for-beginner-vegetarians/)
+- [8 Veggies to Serve Your Child](https://allwomenstalk.com/8-veggies-to-serve-your-child/)
 
 ## Site Information
 

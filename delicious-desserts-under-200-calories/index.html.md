@@ -1,12 +1,12 @@
 ---
-title: "7 Delicious Desserts under 200 Calories ..."
-description: "Sorbet; Rice Pudding; Baked Apple; Frozen Bananas; Fruit Smoothies"
+title: "7 Delicious Desserts under 200 Calories"
+description: "Delicious Desserts under 200 Calories may seem like a dream you can't quite attain, but they're out there, I promise you."
 url: "https://cooking.allwomenstalk.com/delicious-desserts-under-200-calories/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 7 Delicious Desserts under 200 Calories ...
+# 7 Delicious Desserts under 200 Calories
 
 **Delicious Desserts under 200 Calories** may seem like a dream you can't quite attain, but they're out there, I promise you. If you’ve got a sweet tooth, saying no to desserts while you are dieting can be a real test of willpower. Luckily, there are plenty of ways you can satisfy your craving for something sweet after dinner without jeopardizing your healthy eating regime or piling on the pounds. In fact, there are plenty of absolutely **delicious desserts under 200 calories**, you simply have to think outside the box. Forget stodgy, unforgiving on your waistline puddings and try a light and delicious treat from this list of 7 **delicious desserts under 200 calories**.
 
@@ -42,18 +42,18 @@ As you can see, there are loads of **delicious desserts under 200 calories** you
 
 ## Related Posts
 
-- [9 Foods under 100 Calories ...](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
-- [8 Chocolate Desserts for Those on a Diet ...](https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/)
-- [8 Amazingly Low-Fat Desserts for Health-Conscious ...](https://diet.allwomenstalk.com/amazingly-low-fat-desserts-for-health-conscious-eaters/)
-- [6 Tasty Frozen Treats under 200 Calories ...](https://lifestyle.allwomenstalk.com/tasty-frozen-treats-under-200-calories/)
-- [10 Delicious Desserts with Least Calories ...](https://allwomenstalk.com/delicious-desserts-with-least-calories/)
-- [12 Delicious Low Calorie Foods ...](https://allwomenstalk.com/12-delicious-low-calorie-foods/)
-- [10 Healthy Snacks under 200 Calories ...](https://diet.allwomenstalk.com/healthy-snacks-under-200-calories/)
-- [7 Low Calorie Fruit Dessert Recipes ...](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
-- [8 Delicious Healthy Desserts ...](https://health.allwomenstalk.com/delicious-healthy-desserts/)
-- [7 Fresh Salads under 100 Calories ...](https://food.allwomenstalk.com/fresh-salads-under-100-calories/)
-- [8 Quick and Easy Meals under 500 Calories ...](https://diet.allwomenstalk.com/quick-and-easy-meals-under-500-calories/)
-- [8 Snacks under 100 Calories ...](https://food.allwomenstalk.com/snacks-under-100-calories/)
+- [9 Foods under 100 Calories](https://weightloss.allwomenstalk.com/foods-under-100-calories/)
+- [8 Chocolate Desserts for Those on a Diet](https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/)
+- [8 Amazingly Low-Fat Desserts for Health-Conscious Eaters](https://diet.allwomenstalk.com/amazingly-low-fat-desserts-for-health-conscious-eaters/)
+- [6 Tasty Frozen Treats under 200 Calories](https://lifestyle.allwomenstalk.com/tasty-frozen-treats-under-200-calories/)
+- [10 Delicious Desserts with Least Calories](https://allwomenstalk.com/delicious-desserts-with-least-calories/)
+- [12 Delicious Low Calorie Foods](https://allwomenstalk.com/12-delicious-low-calorie-foods/)
+- [10 Healthy Snacks under 200 Calories](https://diet.allwomenstalk.com/healthy-snacks-under-200-calories/)
+- [7 Low Calorie Fruit Dessert Recipes](https://food.allwomenstalk.com/low-calorie-fruit-dessert-recipes/)
+- [8 Delicious Healthy Desserts](https://health.allwomenstalk.com/delicious-healthy-desserts/)
+- [7 Fresh Salads under 100 Calories](https://food.allwomenstalk.com/fresh-salads-under-100-calories/)
+- [8 Quick and Easy Meals under 500 Calories](https://diet.allwomenstalk.com/quick-and-easy-meals-under-500-calories/)
+- [8 Snacks under 100 Calories](https://food.allwomenstalk.com/snacks-under-100-calories/)
 
 ## Site Information
 

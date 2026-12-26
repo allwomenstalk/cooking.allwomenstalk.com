@@ -81,7 +81,7 @@ Ingredients:
 • ½ cup butter
 • 1 cup avocado pulp
 • ½ cup buttermilk
-�� 1 ½ cups plain flour
+• 1 ½ cups plain flour
 • 1 teaspoon baking soda
 • ½ teaspoon nutmeg
 • ½ teaspoon cinnamon

@@ -1,12 +1,12 @@
 ---
-title: "7 Favourite Yoghurt Flavours ..."
-description: "Pear; Raspberry; Peach and Maracuya; Fruits of the Forest; Muesli"
+title: "7 Favourite Yoghurt Flavours"
+description: "I’m a big yoghurt fan, and usually have a fridge full of them."
 url: "https://cooking.allwomenstalk.com/7-favourite-yoghurt-flavours/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Favourite Yoghurt Flavours ...
+# 7 Favourite Yoghurt Flavours
 
 I’m a big yoghurt fan, and usually have a fridge full of them. Yoghurt is an easy dessert (although perhaps rather sugary), and good when you fancy something light. I do get a bit bored with the standard flavours though, and like to try something a bit different. Here are my favourite flavours, some of which are less common. Why not give them a try?
 
@@ -44,18 +44,18 @@ Top Photo Credit: [paco2046 \[skype: hiplakat\]](https://www.flickr.com/photos/p
 
 ## Related Posts
 
-- [8 Chocolate Desserts for Those on a Diet ...](https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/)
-- [nice muffin](https://cooking.allwomenstalk.com/most-marvellous-muffin-recipes/)
-- [which revision would make the instructions easier ...](https://cooking.allwomenstalk.com/unbelievable-uses-for-baking-supplies/)
-- [list of non chocolate candy](https://cooking.allwomenstalk.com/yummy-candies/)
-- [chocolate chip cookies variations](https://cooking.allwomenstalk.com/top-chocolate-chip-cookie-recipes/)
-- [no bake chocolate desserts easy](https://baking.allwomenstalk.com/no-bake-chocolate-desserts/)
 - [best diabetes desserts](https://cooking.allwomenstalk.com/top-desserts-for-diabetes/)
-- [low fat desserts](https://diet.allwomenstalk.com/low-fat-dessert-recipes/)
+- [chocolate chip cookies variations](https://cooking.allwomenstalk.com/top-chocolate-chip-cookie-recipes/)
+- [which revision would make the instructions easier to follow? adding an initial step to specify how to cook the pasta breaking step 5 into two separate steps for whisking and adding cheese specifying what kind of milk to use in step 4 inserting a step with instructions to get a strainer for the cooked pasta](https://cooking.allwomenstalk.com/unbelievable-uses-for-baking-supplies/)
+- [nice muffin](https://cooking.allwomenstalk.com/most-marvellous-muffin-recipes/)
+- [no bake chocolate desserts easy](https://baking.allwomenstalk.com/no-bake-chocolate-desserts/)
 - [steps to make hot chocolate](https://cooking.allwomenstalk.com/tips-for-delicious-home-made-hot-chocolate/)
+- [8 Chocolate Desserts for Those on a Diet](https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/)
+- [low fat desserts](https://diet.allwomenstalk.com/low-fat-dessert-recipes/)
 - [stuff to make with ice cream](https://food.allwomenstalk.com/delicious-things-you-could-do-with-vanilla-ice-cream/)
-- [7 Flavors of Popcorn That I Love ...](https://cooking.allwomenstalk.com/7-flavors-of-popcorn-that-i-love/)
-- [8 of My Favorite Ice Cream Flavors ...](https://cooking.allwomenstalk.com/8-of-my-favorite-ice-cream-flavors/)
+- [list of non chocolate candy](https://cooking.allwomenstalk.com/yummy-candies/)
+- [7 Flavors of Popcorn That I Love](https://cooking.allwomenstalk.com/7-flavors-of-popcorn-that-i-love/)
+- [8 of My Favorite Ice Cream Flavors](https://cooking.allwomenstalk.com/8-of-my-favorite-ice-cream-flavors/)
 
 ## Site Information
 

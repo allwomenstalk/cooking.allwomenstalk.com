@@ -1,12 +1,12 @@
 ---
-title: "8 Simple Pizza Toppings ..."
-description: "Arugula, Cheese and Tomato; Sausage and Red Onion; Spicy Beef; Ham and Ricotta; Salami, Bell Pepper and Feta Cheese"
+title: "8 Simple Pizza Toppings"
+description: "Pizza is always a family favourite and it’s really easy to make your own."
 url: "https://cooking.allwomenstalk.com/8-simple-pizza-toppings/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 8 Simple Pizza Toppings ...
+# 8 Simple Pizza Toppings
 
 Pizza is always a family favourite and it’s really easy to make your own. Whether you keep a couple of ready made bases or packet dough mix handy or make your own dough, here are 8 simple pizza toppings that your family will love. Each recipe is for 2 bases and serves 4.
 
@@ -54,18 +54,18 @@ Top Photo Credit: [svacher](https://www.flickr.com/photos/trufflepig/)
 
 ## Related Posts
 
-- [cooking with pomegranate](https://cooking.allwomenstalk.com/9-recipes-using-pomegranates/)
-- [cooking disasters](https://cooking.allwomenstalk.com/ways-to-salvage-cooking-disasters/)
-- [fall dishes to make](https://cooking.allwomenstalk.com/colorful-autumn-dishes-from-cooking-melangery/)
 - [what is the best italian cookbook](https://cooking.allwomenstalk.com/tasty-italian-cookbooks/)
+- [10 Best Cooking Shows on TV](https://cooking.allwomenstalk.com/best-cooking-shows-on-tv/)
+- [fall dishes to make](https://cooking.allwomenstalk.com/colorful-autumn-dishes-from-cooking-melangery/)
 - [martha stewart apple pie mile high](https://cooking.allwomenstalk.com/different-ways-to-make-apple-pie/)
 - [picnic basket for 8](https://cooking.allwomenstalk.com/8-essential-ingredients-in-a-picnic-basket/)
+- [cooking with pomegranate](https://cooking.allwomenstalk.com/9-recipes-using-pomegranates/)
+- [8 Delicious Meat Based Appetizers](https://cooking.allwomenstalk.com/8-delicious-meat-based-appetizers/)
+- [cooking disasters](https://cooking.allwomenstalk.com/ways-to-salvage-cooking-disasters/)
 - [blog about cooking](https://cooking.allwomenstalk.com/superb-slow-cooking-blogs/)
-- [8 Delicious Meat Based Appetizers ...](https://cooking.allwomenstalk.com/8-delicious-meat-based-appetizers/)
-- [10 Best Cooking Shows on TV ...](https://cooking.allwomenstalk.com/best-cooking-shows-on-tv/)
 - [unmarvellously](https://cooking.allwomenstalk.com/marvellously-magnificent-potato-recipes/)
-- [8 Unusual Pizza Toppings ...](https://cooking.allwomenstalk.com/8-unusual-pizza-toppings/)
-- [8 Quick & Easy Party Appetizers Your Guests Will L...](https://food.allwomenstalk.com/amazingly-quick-easy-party-appetizers-your-guests-will-love/)
+- [8 Unusual Pizza Toppings](https://cooking.allwomenstalk.com/8-unusual-pizza-toppings/)
+- [8 Quick & Easy Party Appetizers Your Guests Will Love](https://food.allwomenstalk.com/amazingly-quick-easy-party-appetizers-your-guests-will-love/)
 
 ## Site Information
 

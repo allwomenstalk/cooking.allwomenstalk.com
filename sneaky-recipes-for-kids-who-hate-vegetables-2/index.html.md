@@ -1,12 +1,12 @@
 ---
-title: "8 Sneaky Recipes for Kids Who Hate Vegetables ..."
-description: "Mini Quiches; Chicken Noodle Soup; Vegetable Frankie; Sweet Potato Sticks; Bubble & Squeak Potato Cakes"
+title: "8 Sneaky Recipes for Kids Who Hate Vegetables"
+description: "Recipes for kids who hate vegetables often have to be rather sneaky."
 url: "https://cooking.allwomenstalk.com/sneaky-recipes-for-kids-who-hate-vegetables-2/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 8 Sneaky Recipes for Kids Who Hate Vegetables ...
+# 8 Sneaky Recipes for Kids Who Hate Vegetables
 
 **Recipes for kids** who hate vegetables often have to be rather sneaky. Kids often decide that they don´t like something that they haven´t tried – or they don´t like a particular vegetable this week. So parents have to be smart when making vegetables for kids.So here are some recipes for children that will help you get those vitamin-packed veggies down them ….
 
@@ -231,18 +231,18 @@ Sources: [busycooks.about.com](https://www.thespruceeats.com/mini-crustless-spin
 
 ## Related Posts
 
-- [new thanksgiving dinner ideas](https://allwomenstalk.com/7-new-ideas-for-thanksgiving-dinner/)
+- [healthy recipes kale](https://diet.allwomenstalk.com/healthy-kale-recipes/)
+- [substitutes for cooking](https://food.allwomenstalk.com/simple-ingredient-substitutions-to-try/)
+- [what is the worst food for you](https://food.allwomenstalk.com/simple-dinner-anyone-can-learn-to-make/)
+- [planning a dinner party for 10](https://lifestyle.allwomenstalk.com/easy-tips-on-throwing-the-best-dinner-party-ever/)
 - [ethnic food ideas](https://cooking.allwomenstalk.com/healthy-and-filling-ethnic-recipes-to-try-this-fall/)
 - [crescent roll instructions](https://cooking.allwomenstalk.com/easy-crescent-roll-recipes/)
-- [best egg sandwich recipes](https://cooking.allwomenstalk.com/great-egg-sandwich-recipes-for-everyone/)
 - [reuse cans](https://diy.allwomenstalk.com/clever-ways-to-repurpose-tuna-cans/)
-- [planning a dinner party for 10](https://lifestyle.allwomenstalk.com/easy-tips-on-throwing-the-best-dinner-party-ever/)
-- [what is the worst food for you](https://food.allwomenstalk.com/simple-dinner-anyone-can-learn-to-make/)
-- [substitutes for cooking](https://food.allwomenstalk.com/simple-ingredient-substitutions-to-try/)
-- [healthy recipes kale](https://diet.allwomenstalk.com/healthy-kale-recipes/)
+- [best egg sandwich recipes](https://cooking.allwomenstalk.com/great-egg-sandwich-recipes-for-everyone/)
+- [new thanksgiving dinner ideas](https://allwomenstalk.com/7-new-ideas-for-thanksgiving-dinner/)
 - [500 calorie lunches for work](https://diet.allwomenstalk.com/quick-and-easy-meals-under-500-calories/)
-- [8 Scrumptious Recipes for Beginner Vegetarians ...](https://food.allwomenstalk.com/scrumptious-recipes-for-beginner-vegetarians/)
-- [8 Veggies to Serve Your Child ...](https://allwomenstalk.com/8-veggies-to-serve-your-child/)
+- [8 Scrumptious Recipes for Beginner Vegetarians](https://food.allwomenstalk.com/scrumptious-recipes-for-beginner-vegetarians/)
+- [8 Veggies to Serve Your Child](https://allwomenstalk.com/8-veggies-to-serve-your-child/)
 
 ## Site Information
 

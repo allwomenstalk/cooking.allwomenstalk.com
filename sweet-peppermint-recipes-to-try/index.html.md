@@ -1,12 +1,12 @@
 ---
-title: "8 Sweet Peppermint Recipes to Try ..."
-description: "Peppermint Marshmallow Pops...; Candy Cane Cookies..."
+title: "8 Sweet Peppermint Recipes to Try"
+description: "Can you believe it, Christmas and the winter holiday season is just around the corner."
 url: "https://cooking.allwomenstalk.com/sweet-peppermint-recipes-to-try/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 8 Sweet Peppermint Recipes to Try ...
+# 8 Sweet Peppermint Recipes to Try
 
 Can you believe it, Christmas and the winter holiday season is just around the corner. So what's better than **peppermint recipes** for winter when you are stuck inside on a cold, snowy night! Where else other than pinterest would you find inspiration for fun recipes like peppermint whoopie pies, peppermint bark, and peppermint martinis! Continue reading for more tasty ideas and 8 Sweet Peppermint Recipes to Try...
 
@@ -298,18 +298,18 @@ _Top Photo_
 
 ## Related Posts
 
-- [list of 90s candy](https://lifestyle.allwomenstalk.com/90s-candies-that-i-loved/)
-- [co bigelow rose salve ingredients](https://food.allwomenstalk.com/decadent-chocolate-recipes/)
-- [edp cupcakes](https://food.allwomenstalk.com/sweet-recipes-for-valentines-day/)
-- [sweet and creamy desserts 9 letters](https://food.allwomenstalk.com/divine-desserts-for-valentines-day/)
-- [ways to use nutella](https://food.allwomenstalk.com/delicious-recipes-using-nutella/)
-- [delicious cookie recipes](https://baking.allwomenstalk.com/delicious-cookie-recipes-you-wont-be-able-to-resist/)
-- [candy making](https://food.allwomenstalk.com/tips-for-making-candy/)
-- [indulge cupcakery](https://food.allwomenstalk.com/delicious-cupcake-flavors-to-indulge-in/)
 - [bacon desert](https://food.allwomenstalk.com/daring-desserts-with-bacon/)
+- [candy making](https://food.allwomenstalk.com/tips-for-making-candy/)
+- [delicious cookie recipes](https://baking.allwomenstalk.com/delicious-cookie-recipes-you-wont-be-able-to-resist/)
+- [edp cupcakes](https://food.allwomenstalk.com/sweet-recipes-for-valentines-day/)
+- [co bigelow rose salve ingredients](https://food.allwomenstalk.com/decadent-chocolate-recipes/)
+- [list of 90s candy](https://lifestyle.allwomenstalk.com/90s-candies-that-i-loved/)
+- [indulge cupcakery](https://food.allwomenstalk.com/delicious-cupcake-flavors-to-indulge-in/)
 - [store-bought alfredo sauce hacks](https://food.allwomenstalk.com/delicious-muffin-tin-recipes/)
-- [8 Desserts You Have to Try ...](https://thecrepescafe.com/8-desserts-you-have-to-try/)
-- [7 Cool Recipes to Try ...](https://cooking.allwomenstalk.com/7-cool-recipes-to-try/)
+- [ways to use nutella](https://food.allwomenstalk.com/delicious-recipes-using-nutella/)
+- [sweet and creamy desserts 9 letters](https://food.allwomenstalk.com/divine-desserts-for-valentines-day/)
+- [8 Desserts You Have to Try](https://thecrepescafe.com/8-desserts-you-have-to-try/)
+- [7 Cool Recipes to Try](https://cooking.allwomenstalk.com/7-cool-recipes-to-try/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Really Weird Foods from the Sea ..."
-description: "Death by Fish; Revenge on Jaws; Aye Aye, No No; Fish in Wine Sauce; It Stinks of Fish"
+title: "7 Really Weird Foods from the Sea"
+description: "I’ll try most things when it comes to food. I have a very wide range of tastes although I actually can’t stand Broccoli."
 url: "https://cooking.allwomenstalk.com/7-really-weird-foods-from-the-sea/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 Really Weird Foods from the Sea ...
+# 7 Really Weird Foods from the Sea
 
 I’ll try most things when it comes to food. I have a very wide range of tastes although I actually can’t stand Broccoli. I thought I was being very avant garde when I first had chicken’s feet and baked eel back in the early 90s and when I tried fish head curry in Sri Lanka but it seems that there’s a contest among the world’s chef to find interesting and new foods to introduce us to. There are however certain traditional dishes that have featured in some diets for thousands of years and to be honest I don’t think you’ll ever get me to eat them. I’ve also noticed that many of them are fish so this list concentrates on fruits de mar and I’ll cover non-fishy things another time. BTW have you noticed how when people try something new they invariably say it tastes like chicken?
 
@@ -44,18 +44,18 @@ Top Photo Credit: [SydneyWalker](https://www.flickr.com/photos/sydneywalker/1070
 
 ## Related Posts
 
-- [Top 10 Foods with Antioxidants ...](https://diet.allwomenstalk.com/top-foods-with-antioxidants/)
-- [8 Best Organic Foods to Buy ...](https://food.allwomenstalk.com/best-organic-foods-to-buy/)
-- [8 Food Additvies to Steer Clear of ...](https://diet.allwomenstalk.com/food-additvies-to-steer-clear-of/)
 - [smart food ideas](https://cooking.allwomenstalk.com/quick-smart-foods/)
-- [8 Foods That Fight Pain ...](https://cooking.allwomenstalk.com/foods-that-fight-pain/)
 - [vending machines healthy options](https://cooking.allwomenstalk.com/healthy-vending-machine-snacks/)
 - [healthy alternative meals](https://diet.allwomenstalk.com/healthy-and-diet-friendly-alternatives-to-your-favorite-comfort-foods/)
-- [natural anti inflammatory foods](https://cooking.allwomenstalk.com/delicious-natural-anti-inflammatory-foods/)
-- [7 Fast Foods to Avoid Altogether ...](https://diet.allwomenstalk.com/fast-foods-to-avoid-altogether/)
+- [Top 10 Foods with Antioxidants](https://diet.allwomenstalk.com/top-foods-with-antioxidants/)
+- [8 Best Organic Foods to Buy](https://food.allwomenstalk.com/best-organic-foods-to-buy/)
+- [8 Foods That Fight Pain](https://cooking.allwomenstalk.com/foods-that-fight-pain/)
+- [8 Food Additvies to Steer Clear of](https://diet.allwomenstalk.com/food-additvies-to-steer-clear-of/)
+- [7 Fast Foods to Avoid Altogether](https://diet.allwomenstalk.com/fast-foods-to-avoid-altogether/)
 - [foods most people dont like](https://cooking.allwomenstalk.com/foods-we-hate-but-shouldnt/)
-- [7 Most Exotic Delicacies in the World ...](https://cooking.allwomenstalk.com/7-most-exotic-delicacies-in-the-world/)
-- [7 Unusual Foods for the Barbecue ...](https://cooking.allwomenstalk.com/unusual-foods-for-the-barbecue/)
+- [natural anti inflammatory foods](https://cooking.allwomenstalk.com/delicious-natural-anti-inflammatory-foods/)
+- [7 Most Exotic Delicacies in the World](https://cooking.allwomenstalk.com/7-most-exotic-delicacies-in-the-world/)
+- [7 Unusual Foods for the Barbecue](https://cooking.allwomenstalk.com/unusual-foods-for-the-barbecue/)
 
 ## Site Information
 

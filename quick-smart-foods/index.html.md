@@ -1,12 +1,12 @@
 ---
-title: "10 Quick Smart Foods to Always Have in Your Kitchen ..."
-description: "Microwaveable Rice; Frozen Peas; Herbs in a Tube or Frozen; Passata; Mascarpone"
+title: "10 Quick Smart Foods to Always Have in Your Kitchen"
+description: "We all lead busy lives so any help around the home is always welcome."
 url: "https://cooking.allwomenstalk.com/quick-smart-foods/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2023-06-06"
 ---
 
-# 10 Quick Smart Foods to Always Have in Your Kitchen ...
+# 10 Quick Smart Foods to Always Have in Your Kitchen
 
 We all lead busy lives so any help around the home is always welcome. As a mother or wife, putting healthy, tasty and enjoyable food on the table can seem such a chore sometimes. To keep everybody happy it takes effort and imagination and if you also work for a living, it can be very sapping at the end of a long day. There’s no need to strive to be a domestic goddess. If you apply a little foresight when you are shopping you can have a kitchen full of items ready to turn into delicious meals in minutes. Here are 10 quick smart foods to buy to cope with any meal demand.
 
@@ -56,18 +56,18 @@ If you’ve got any shortcut foods you think we can all benefit from, why not le
 
 ## Related Posts
 
-- [Top 10 Foods with Antioxidants ...](https://diet.allwomenstalk.com/top-foods-with-antioxidants/)
-- [8 Foods That Fight Pain ...](https://cooking.allwomenstalk.com/foods-that-fight-pain/)
+- [vending machines healthy options](https://cooking.allwomenstalk.com/healthy-vending-machine-snacks/)
+- [healthy alternative meals](https://diet.allwomenstalk.com/healthy-and-diet-friendly-alternatives-to-your-favorite-comfort-foods/)
+- [Top 10 Foods with Antioxidants](https://diet.allwomenstalk.com/top-foods-with-antioxidants/)
+- [8 Best Organic Foods to Buy](https://food.allwomenstalk.com/best-organic-foods-to-buy/)
+- [8 Foods That Fight Pain](https://cooking.allwomenstalk.com/foods-that-fight-pain/)
+- [8 Food Additvies to Steer Clear of](https://diet.allwomenstalk.com/food-additvies-to-steer-clear-of/)
+- [7 Fast Foods to Avoid Altogether](https://diet.allwomenstalk.com/fast-foods-to-avoid-altogether/)
 - [foods most people dont like](https://cooking.allwomenstalk.com/foods-we-hate-but-shouldnt/)
 - [natural anti inflammatory foods](https://cooking.allwomenstalk.com/delicious-natural-anti-inflammatory-foods/)
-- [10 Healthy Diet Foods for Fall ...](https://diet.allwomenstalk.com/healthy-diet-foods-for-fall/)
-- [8 Food Additvies to Steer Clear of ...](https://diet.allwomenstalk.com/food-additvies-to-steer-clear-of/)
-- [8 Best Organic Foods to Buy ...](https://food.allwomenstalk.com/best-organic-foods-to-buy/)
-- [healthy alternative meals](https://diet.allwomenstalk.com/healthy-and-diet-friendly-alternatives-to-your-favorite-comfort-foods/)
-- [vending machines healthy options](https://cooking.allwomenstalk.com/healthy-vending-machine-snacks/)
-- [7 Fast Foods to Avoid Altogether ...](https://diet.allwomenstalk.com/fast-foods-to-avoid-altogether/)
-- [7 Must Have Things in Your Fridge ...](https://cooking.allwomenstalk.com/7-must-have-things-in-your-fridge/)
-- [10 Thrifty Food Tips ...](https://cooking.allwomenstalk.com/thrifty-food-tips/)
+- [10 Healthy Diet Foods for Fall](https://diet.allwomenstalk.com/healthy-diet-foods-for-fall/)
+- [7 Must Have Things in Your Fridge](https://cooking.allwomenstalk.com/7-must-have-things-in-your-fridge/)
+- [10 Thrifty Food Tips](https://cooking.allwomenstalk.com/thrifty-food-tips/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Making Sun Tea ..."
-description: "Pick the Right Day; Choose the Right Spot; Start with Hot Water; Try Simple Syrup; Strengths and Weaknesses"
+title: "7 Tips for Making Sun Tea"
+description: "As a Southern girl, I love iced tea – and if it's homemade, that's even better."
 url: "https://cooking.allwomenstalk.com/tips-for-making-sun-tea/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-07-20"
 ---
 
-# 7 Tips for Making Sun Tea ...
+# 7 Tips for Making Sun Tea
 
 As a Southern girl, I love iced tea – and if it's homemade, that's even better. For that matter, it's more affordable than store bought gallons of Arizona or Lipton tea, and since you can fix it to your own preferences, it often tastes better, too. One of my favorite things about spring and summer, with all those sunny days, is that you can make sun tea. Sun tea is, of course, brewed in the sun, and maybe it's just me, but I think some of that sunshine flavors the taste of the final result. If you're a fan of this kind of tea or think you'd like to try it, then here are some tips for making sun tea that tastes incredible!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [allhallowseve77](https://www.flickr.com/photos/29246314@N06/3
 
 ## Related Posts
 
-- [8 Favorite Summer Drinks (and the Things You Shoul...](https://health.allwomenstalk.com/favorite-summer-drinks-and-the-things-you-should-know-about-them/)
-- [delicious fruit smoothie](https://food.allwomenstalk.com/delicious-fruit-smoothie-recipes/)
-- [7 Incredibly Healthy Herbal Teas ...](https://health.allwomenstalk.com/incredibly-healthy-herbal-teas/)
-- [couples oasis](https://lifestyle.allwomenstalk.com/ways-inward-oasis-helps-couples-find-their-blended-spirit/)
-- [10 Simple but Surefire Tips for Responsible Drinki...](https://health.allwomenstalk.com/simple-but-surefire-tips-for-responsible-drinking-during-the-holiday-season/)
-- [funny bloody mary quotes](https://food.allwomenstalk.com/chillingly-spooky-but-outrageously-fabulous-cocktail-recipes/)
-- [simply spritzer](https://cooking.allwomenstalk.com/cool-summer-wine-spritzer-recipes-to-try/)
-- [tomato juice healthy](https://food.allwomenstalk.com/top-beverages-to-help-you-keep-a-healthy-heart/)
 - [hot toddy for sleep](https://cooking.allwomenstalk.com/best-hot-drinks-for-bedtime/)
+- [simply spritzer](https://cooking.allwomenstalk.com/cool-summer-wine-spritzer-recipes-to-try/)
+- [funny bloody mary quotes](https://food.allwomenstalk.com/chillingly-spooky-but-outrageously-fabulous-cocktail-recipes/)
+- [delicious fruit smoothie](https://food.allwomenstalk.com/delicious-fruit-smoothie-recipes/)
 - [juice blends](https://cooking.allwomenstalk.com/8-fabulous-juice-blends/)
-- [7 Ways to Make Drinking Water Easy ...](https://weightloss.allwomenstalk.com/ways-to-make-drinking-water-easy/)
-- [5 Tips on Making a Vegetable Garden ...](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
+- [tomato juice healthy](https://food.allwomenstalk.com/top-beverages-to-help-you-keep-a-healthy-heart/)
+- [8 Favorite Summer Drinks (and the Things You Should Know about Them)](https://health.allwomenstalk.com/favorite-summer-drinks-and-the-things-you-should-know-about-them/)
+- [10 Simple but Surefire Tips for Responsible Drinking during the Holiday Season](https://health.allwomenstalk.com/simple-but-surefire-tips-for-responsible-drinking-during-the-holiday-season/)
+- [7 Incredibly Healthy Herbal Teas](https://health.allwomenstalk.com/incredibly-healthy-herbal-teas/)
+- [couples oasis](https://lifestyle.allwomenstalk.com/ways-inward-oasis-helps-couples-find-their-blended-spirit/)
+- [7 Ways to Make Drinking Water Easy](https://weightloss.allwomenstalk.com/ways-to-make-drinking-water-easy/)
+- [5 Tips on Making a Vegetable Garden](https://gardening.allwomenstalk.com/5-tips-on-making-a-vegetable-garden/)
 
 ## Site Information
 

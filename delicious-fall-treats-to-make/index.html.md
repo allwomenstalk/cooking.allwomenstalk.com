@@ -1,12 +1,12 @@
 ---
-title: "9 Delicious Fall Treats to Make ..."
-description: "Caramel Apples; Pumpkin Cheesecake; Apple Bread Pudding; Pumpkin Cookies; Spiced Upside-down Apple Bundt Cake"
+title: "9 Delicious Fall Treats to Make"
+description: "Fall is upon us folks and that means all the fall treats that you can eat!"
 url: "https://cooking.allwomenstalk.com/delicious-fall-treats-to-make/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 9 Delicious Fall Treats to Make ...
+# 9 Delicious Fall Treats to Make
 
 Fall is upon us folks and that means all the fall treats that you can eat! If you're looking for some awesome fall treats that are not only delicious to make but that are totally full of fall flavors and spice, I've got the ticket! I've got the top 9 fall treats that not only taste good, but that are so autumn-filled, you'll think you are out in the orchard apple picking or enjoying the crisp fall air right in your own home!
 
@@ -343,22 +343,20 @@ So girls, there you have it! All of my top fall treats that you've just got to t
 [delish.com](https://goo.gl/vWvEf7)
 [delish.com](https://www.delish.com/cooking/recipe-ideas/recipes/a15148/skillet-baked-pear-apple-crisp-recipe-fw0211/)
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/106890191125954834/)
-
 ## Related Posts
 
-- [5 Healthy Soup Recipes Great for Fall ...](https://cooking.allwomenstalk.com/healthy-soup-recipes-great-for-fall/)
-- [10 Scrumptious Fall Foods ...](https://food.allwomenstalk.com/scrumptious-fall-foods/)
-- [9 Delightful and Easy-to-Make Desserts ...](https://food.allwomenstalk.com/delightful-and-easy-to-make-desserts/)
-- [7 Fabulous Pumpkin and Apple Recipes ...](https://allwomenstalk.com/7-fabulous-pumpkin-and-apple-recipes/)
-- [10 Tasty Mixed Drinks for Fall ...](https://allwomenstalk.com/10-tasty-mixed-drinks-for-fall/)
-- [9 Delicious Holiday Desserts ...](https://allwomenstalk.com/9-delicious-holiday-desserts/)
-- [8 Tasty Winter Treats ...](https://allwomenstalk.com/8-tasty-winter-treats/)
-- [10 Easter Treats to Make ...](https://allwomenstalk.com/10-easter-treats-to-make/)
-- [10 Drool-inducing Fall Cookie Recipes ...](https://thecrepescafe.com/drool-inducing-fall-cookie-recipes/)
-- [7 Apple Recipes for Fall Not to Miss ...](https://eatial.com/apple-recipes-for-fall-not-to-miss/)
-- [10 Deliciously Delightful Vegan Dessert for Fall ....](https://eatial.com/deliciously-delightful-vegan-dessert-for-fall/)
-- [9 Pumpkin Spice Treats to Love This Fall ...](https://thecrepescafe.com/pumpkin-spice-treats-to-love-this-fall/)
+- [5 Healthy Soup Recipes Great for Fall](https://cooking.allwomenstalk.com/healthy-soup-recipes-great-for-fall/)
+- [10 Scrumptious Fall Foods](https://food.allwomenstalk.com/scrumptious-fall-foods/)
+- [9 Delightful and Easy-to-Make Desserts](https://food.allwomenstalk.com/delightful-and-easy-to-make-desserts/)
+- [7 Fabulous Pumpkin and Apple Recipes](https://allwomenstalk.com/7-fabulous-pumpkin-and-apple-recipes/)
+- [10 Tasty Mixed Drinks for Fall](https://allwomenstalk.com/10-tasty-mixed-drinks-for-fall/)
+- [9 Delicious Holiday Desserts](https://allwomenstalk.com/9-delicious-holiday-desserts/)
+- [8 Tasty Winter Treats](https://allwomenstalk.com/8-tasty-winter-treats/)
+- [10 Easter Treats to Make](https://allwomenstalk.com/10-easter-treats-to-make/)
+- [10 Drool-inducing Fall Cookie Recipes](https://thecrepescafe.com/drool-inducing-fall-cookie-recipes/)
+- [7 Apple Recipes for Fall Not to Miss](https://eatial.com/apple-recipes-for-fall-not-to-miss/)
+- [10 Deliciously Delightful Vegan Dessert for Fall](https://eatial.com/deliciously-delightful-vegan-dessert-for-fall/)
+- [9 Pumpkin Spice Treats to Love This Fall](https://thecrepescafe.com/pumpkin-spice-treats-to-love-this-fall/)
 
 ## Site Information
 

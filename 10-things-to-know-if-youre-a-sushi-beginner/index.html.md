@@ -1,12 +1,12 @@
 ---
-title: "10 Things to Know if You're a Sushi Beginner ..."
-description: "It’s Japanese; And That’s Seaweed; The Rice Has It; Mildly Fishy; Sashimi Straight up"
+title: "10 Things to Know if You're a Sushi Beginner"
+description: "I’m still considerably new to sushi. Because of a shellfish allergy, I gave up eating regular fish for nearly a decade."
 url: "https://cooking.allwomenstalk.com/10-things-to-know-if-youre-a-sushi-beginner/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 10 Things to Know if You're a Sushi Beginner ...
+# 10 Things to Know if You're a Sushi Beginner
 
 I’m still considerably new to sushi. Because of a shellfish allergy, I gave up eating regular fish for nearly a decade. A couple years ago (thanks to the boyfriend) I slowly started coming out of my anxiety shell – and being more experimental with food. Now, I am totally addicted to it.
 
@@ -56,18 +56,18 @@ Top Photo Credit: [e-wander](https://www.flickr.com/photos/e-wander/4142953701/s
 
 ## Related Posts
 
-- [care for koi](https://gardening.allwomenstalk.com/5-tips-on-caring-for-koi/)
-- [10 Tips for Setting a Lovely Table ...](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
 - [last minute dinner ideas for company](https://cooking.allwomenstalk.com/7-tips-for-throwing-a-dinner-party-at-the-last-minute/)
-- [photographing butterflies](https://gardening.allwomenstalk.com/5-tips-on-photographing-butterflies/)
-- [5 Tips on Making the Right Pumpkin ...](https://gardening.allwomenstalk.com/5-tips-on-making-the-right-pumpkin/)
-- [5 Tips on Having a Bird Feeder ...](https://gardening.allwomenstalk.com/5-tips-on-having-a-bird-feeder/)
-- [5 Tips on Raising Ducks ...](https://gardening.allwomenstalk.com/5-tips-on-raising-ducks/)
 - [bbq for beginners](https://cooking.allwomenstalk.com/tips-for-the-barbecue-beginner/)
-- [5 Tips on Getting Misteltoe ...](https://gardening.allwomenstalk.com/5-tips-on-getting-misteltoe/)
+- [10 Tips for Setting a Lovely Table](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
 - [chasing bugs](https://gardening.allwomenstalk.com/5-tips-on-chasing-bugs-away/)
-- [10 Thrifty Food Tips ...](https://cooking.allwomenstalk.com/thrifty-food-tips/)
-- [7 Things to Remember about Serving Sizes ...](https://diet.allwomenstalk.com/things-to-remember-about-serving-sizes/)
+- [5 Tips on Having a Bird Feeder](https://gardening.allwomenstalk.com/5-tips-on-having-a-bird-feeder/)
+- [photographing butterflies](https://gardening.allwomenstalk.com/5-tips-on-photographing-butterflies/)
+- [5 Tips on Getting Misteltoe](https://gardening.allwomenstalk.com/5-tips-on-getting-misteltoe/)
+- [care for koi](https://gardening.allwomenstalk.com/5-tips-on-caring-for-koi/)
+- [5 Tips on Making the Right Pumpkin](https://gardening.allwomenstalk.com/5-tips-on-making-the-right-pumpkin/)
+- [5 Tips on Raising Ducks](https://gardening.allwomenstalk.com/5-tips-on-raising-ducks/)
+- [10 Thrifty Food Tips](https://cooking.allwomenstalk.com/thrifty-food-tips/)
+- [7 Things to Remember about Serving Sizes](https://diet.allwomenstalk.com/things-to-remember-about-serving-sizes/)
 
 ## Site Information
 

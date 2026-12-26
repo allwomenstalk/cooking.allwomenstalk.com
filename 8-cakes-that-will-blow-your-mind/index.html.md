@@ -1,9 +1,9 @@
 ---
 title: "I Tested 8 Classic Cake Recipes So You Don’t Have To"
-description: "Red Velvet; Boston Cream Pie; Nigella’s Butterscotch Layer Cake; Carrot Cake; Baked Vanilla Cheesecake"
+description: "I once read that you should only eat sweet things that you’ve put together yourself."
 url: "https://cooking.allwomenstalk.com/8-cakes-that-will-blow-your-mind/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-08-03"
 ---
 
 # I Tested 8 Classic Cake Recipes So You Don’t Have To
@@ -58,18 +58,18 @@ What classic cakes have I left out? What are your personal favourites, and which
 
 ## Related Posts
 
-- [7 Amazing Wedding Cake Designs ...](https://baking.allwomenstalk.com/7-amazing-wedding-cake-designs/)
-- [5 Awesome Cakes Your Groom Will Love ...](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
-- [8 Wedding Cake Ideas Your Guests Will Love ...](https://wedding.allwomenstalk.com/wedding-cake-ideas-your-guests-will-love/)
-- [8 Desserts You Have to Try ...](https://thecrepescafe.com/8-desserts-you-have-to-try/)
-- [8 Incredibly Cute Cupcake Recipes ...](https://thecrepescafe.com/incredibly-cute-cupcake-recipes/)
-- [8 Extraordinarily Yummy Vegan Cakes ...](https://cooking.allwomenstalk.com/extraordinarily-yummy-vegan-cakes/)
-- [7 Exquisitely Delicious and Easy-to-Bake Cakes ...](https://food.allwomenstalk.com/exquisitely-delicious-and-easy-to-bake-cakes/)
-- [8 Fabulous Desserts for Christmas ...](https://eatial.com/8-fabulous-desserts-for-christmas/)
-- [7 Brilliant Home-Baked Cakes ...](https://baking.allwomenstalk.com/7-brilliant-home-baked-cakes/)
-- [7 Beautiful Wedding Cakes ...](https://allwomenstalk.com/7-most-beautiful-wedding-cakes/)
-- [8 Awesome Cookie Recipes ...](https://thecrepescafe.com/8-awesome-cookie-recipes/)
-- [8 Unbelievable Cakes ...](https://allwomenstalk.com/8-unbelievable-cakes/)
+- [7 Amazing Wedding Cake Designs](https://baking.allwomenstalk.com/7-amazing-wedding-cake-designs/)
+- [5 Awesome Cakes Your Groom Will Love](https://wedding.allwomenstalk.com/5-awesome-cakes-your-groom-will-love/)
+- [8 Wedding Cake Ideas Your Guests Will Love](https://wedding.allwomenstalk.com/wedding-cake-ideas-your-guests-will-love/)
+- [8 Desserts You Have to Try](https://thecrepescafe.com/8-desserts-you-have-to-try/)
+- [8 Incredibly Cute Cupcake Recipes](https://thecrepescafe.com/incredibly-cute-cupcake-recipes/)
+- [8 Extraordinarily Yummy Vegan Cakes](https://cooking.allwomenstalk.com/extraordinarily-yummy-vegan-cakes/)
+- [7 Exquisitely Delicious and Easy-to-Bake Cakes](https://food.allwomenstalk.com/exquisitely-delicious-and-easy-to-bake-cakes/)
+- [8 Fabulous Desserts for Christmas](https://eatial.com/8-fabulous-desserts-for-christmas/)
+- [7 Brilliant Home-Baked Cakes](https://baking.allwomenstalk.com/7-brilliant-home-baked-cakes/)
+- [7 Beautiful Wedding Cakes](https://allwomenstalk.com/7-most-beautiful-wedding-cakes/)
+- [8 Awesome Cookie Recipes](https://thecrepescafe.com/8-awesome-cookie-recipes/)
+- [8 Unbelievable Cakes](https://allwomenstalk.com/8-unbelievable-cakes/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Fantastic Fillings for Jacket Potatoes ..."
-description: "Peanut Stuffing; Beef Fajita; Brazilian Picadillo; Chicken & Mushroom Spud Pies; Smoked Mackerel & Spring Onion"
+title: "8 Fantastic Fillings for Jacket Potatoes"
+description: "Jacket potatoes really don't get enough credit, do they? The humble jacket potato is not really given its rightful status among snacks and side dishes."
 url: "https://cooking.allwomenstalk.com/fantastic-fillings-for-jacket-potatoes/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 8 Fantastic Fillings for Jacket Potatoes ...
+# 8 Fantastic Fillings for Jacket Potatoes
 
 **Jacket potatoes** really don't get enough credit, do they? The humble **jacket potato** is not really given its rightful status among snacks and side dishes. Yet it provides the basis for some great snacks, as well as accompanying main courses. Naturally potato skins are wonderful served simply with butter and grated cheese, but there are many more toppings. Try these fantastic fillings for jacket spuds …
 
@@ -70,18 +70,18 @@ A **jacket potato** makes a great lunch, and with a little forethought you can h
 
 ## Related Posts
 
-- [upside down jalapeno cornbread joshua weissman](https://cooking.allwomenstalk.com/fabulous-bread-recipes-from-around-the-world/)
-- [teacher appreciation food ideas](https://food.allwomenstalk.com/easy-dinner-recipes-for-two-to-wow-your-man/)
-- [problems with mrs dash](https://diet.allwomenstalk.com/extremely-delicious-low-sodium-recipes/)
-- [recipes using lots of vegetables](https://cooking.allwomenstalk.com/extraordinary-vegetable-recipes/)
-- [food commercials tricks](https://food.allwomenstalk.com/tricks-advertisers-use-to-make-food-look-good/)
-- [non vegan water](https://cooking.allwomenstalk.com/great-vegan-recipes-for-non-vegans-to-try/)
 - [scrumptious in spanish](https://allwomenstalk.com/wonderfully-scrumptious-spanish-cooking-blogs/)
 - [blog english moroccan](https://allwomenstalk.com/wonderfully-mouthwatering-moroccan-food-blogs/)
-- [skinny kitchen secrets](https://food.allwomenstalk.com/old-and-true-kitchen-secrets-worth-knowing/)
+- [non vegan water](https://cooking.allwomenstalk.com/great-vegan-recipes-for-non-vegans-to-try/)
+- [recipes using lots of vegetables](https://cooking.allwomenstalk.com/extraordinary-vegetable-recipes/)
 - [easy entre](https://food.allwomenstalk.com/delicious-and-easy-entrees/)
-- [7 Meat and Potatoes Recipes ...](https://eatial.com/7-meat-and-potatoes-recipes/)
-- [8 Best Spring Recipes ...](https://allwomenstalk.com/8-best-spring-recipes/)
+- [food commercials tricks](https://food.allwomenstalk.com/tricks-advertisers-use-to-make-food-look-good/)
+- [teacher appreciation food ideas](https://food.allwomenstalk.com/easy-dinner-recipes-for-two-to-wow-your-man/)
+- [problems with mrs dash](https://diet.allwomenstalk.com/extremely-delicious-low-sodium-recipes/)
+- [skinny kitchen secrets](https://food.allwomenstalk.com/old-and-true-kitchen-secrets-worth-knowing/)
+- [upside down jalapeno cornbread joshua weissman](https://cooking.allwomenstalk.com/fabulous-bread-recipes-from-around-the-world/)
+- [7 Meat and Potatoes Recipes](https://eatial.com/7-meat-and-potatoes-recipes/)
+- [8 Best Spring Recipes](https://allwomenstalk.com/8-best-spring-recipes/)
 
 ## Site Information
 

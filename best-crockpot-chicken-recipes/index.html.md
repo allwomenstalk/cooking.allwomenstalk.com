@@ -1,12 +1,12 @@
 ---
-title: "20+ Best Crockpot Chicken Recipes ..."
-description: "Slow Cooker Bacon Garlic Chicken Breast; Slow Cooker Chicken Fajita Bowls Recipe; Garlic Butter Chicken and Pasta; Easy Chicken Santa Fe"
+title: "20+ Best Crockpot Chicken Recipes"
+description: "Looking for an easy and delicious chicken recipe? Look no further than your crockpot!"
 url: "https://cooking.allwomenstalk.com/best-crockpot-chicken-recipes/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-09-21"
 ---
 
-# 20+ Best Crockpot Chicken Recipes ...
+# 20+ Best Crockpot Chicken Recipes
 
 Looking for an easy and delicious chicken recipe? Look no further than your crockpot! These crockpot chicken recipes are perfect for busy weeknights or lazy weekends. Whether you're looking for a hearty soup, a comforting casserole, or a simple yet flavorful chicken dish, we've got you covered.
 
@@ -194,18 +194,18 @@ Full recipe with direction on [Keyingredient](https://www.keyingredient.com/reci
 
 ## Related Posts
 
-- [grilled shrimp and chorizo](https://allwomenstalk.com/grilled-shrimp-chorizo-appetizers-recipe/)
-- [plated menus](https://food.allwomenstalk.com/best-plated-recipes/)
-- [lean meat for acid reflux](https://diet.allwomenstalk.com/best-gerd-recipes/)
 - [saurkraut meals](https://food.allwomenstalk.com/best-sauerkraut-recipes/)
-- [single serve baked mac and cheese](https://food.allwomenstalk.com/best-mini-cocotte-recipes/)
-- [best asian fish recipes](https://food.allwomenstalk.com/best-asian-fish-recipes/)
-- [ground sirloin recipes](https://food.allwomenstalk.com/best-ground-sirloin-recipes/)
-- [healthy shaved steak recipes](https://food.allwomenstalk.com/best-recipes-with-shaved-steak/)
+- [grilled shrimp and chorizo](https://allwomenstalk.com/grilled-shrimp-chorizo-appetizers-recipe/)
 - [bagel sandwich maker](https://food.allwomenstalk.com/best-breakfast-sandwich-maker-recipes/)
+- [lean meat for acid reflux](https://diet.allwomenstalk.com/best-gerd-recipes/)
+- [best asian fish recipes](https://food.allwomenstalk.com/best-asian-fish-recipes/)
 - [dessert](https://eatial.com/best-ellie-krieger-recipes/)
-- [7 Tasty Slow-Cooker Recipes ...](https://cooking.allwomenstalk.com/tasty-slow-cooker-recipes/)
-- [7 Gratifyingly Easy & Delicious Crockpot Recipes ....](https://cooking.allwomenstalk.com/easy-delicious-crockpot-recipes/)
+- [ground sirloin recipes](https://food.allwomenstalk.com/best-ground-sirloin-recipes/)
+- [single serve baked mac and cheese](https://food.allwomenstalk.com/best-mini-cocotte-recipes/)
+- [healthy shaved steak recipes](https://food.allwomenstalk.com/best-recipes-with-shaved-steak/)
+- [plated menus](https://food.allwomenstalk.com/best-plated-recipes/)
+- [7 Tasty Slow-Cooker Recipes](https://cooking.allwomenstalk.com/tasty-slow-cooker-recipes/)
+- [7 Gratifyingly Easy & Delicious Crockpot Recipes](https://cooking.allwomenstalk.com/easy-delicious-crockpot-recipes/)
 
 ## Site Information
 

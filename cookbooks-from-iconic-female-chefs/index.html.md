@@ -1,12 +1,12 @@
 ---
-title: "8 Cookbooks from Iconic Female Chefs ..."
-description: "Elizabeth David; Julia Child; Delia Smith; Nigella Lawson; Ina Garten"
+title: "8 Cookbooks from Iconic Female Chefs"
+description: "Looking at television food programmes and the chefs behind many top restaurants it would be easy to believe it was a man’s game."
 url: "https://cooking.allwomenstalk.com/cookbooks-from-iconic-female-chefs/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 8 Cookbooks from Iconic Female Chefs ...
+# 8 Cookbooks from Iconic Female Chefs
 
 Looking at television food programmes and the chefs behind many top restaurants it would be easy to believe it was a man’s game. But in recent years the rise of successful women in the kitchens of new foodie destination restaurants, and on our TV screens, means that nowadays your favourite chef or cookbook writer may well be a woman. And in fact, they’ve been there all the time. Here are 8 cookbooks from iconic female chefs – taste them and feel proud to be a woman.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [sj_sanders](https://www.flickr.com/photos/sj_sanders/42955686
 
 ## Related Posts
 
-- [8 Notorious Women ...](https://celebs.allwomenstalk.com/8-notorious-women/)
-- [8 Surprisingly Good Books by Celebrities ...](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
-- [10 Influential Women Throughout History ...](https://lifestyle.allwomenstalk.com/influential-women-throughout-history/)
-- [10 Best Cook-Books ...](https://allwomenstalk.com/10-best-cook-books/)
-- [10 Diet Books I Love ...](https://allwomenstalk.com/10-diet-books-i-love/)
-- [10 Cookbooks I Absolutely Love ...](https://allwomenstalk.com/10-cookbooks-i-absolutely-love/)
-- [8 Fantastic Children's Authors ...](https://allwomenstalk.com/8-fantastic-childrens-authors/)
-- [8 Celebrity Books Worth Reading ...](https://allwomenstalk.com/8-celebrity-books-worth-reading/)
-- [7 Extraordinary Women Who Changed the World ...](https://celebs.allwomenstalk.com/extraordinary-women-who-changed-the-world/)
-- [10 Autumn Cookbooks You Must Read ...](https://food.allwomenstalk.com/autumn-cookbooks-you-must-read/)
-- [8 Great Women in Show Business ...](https://movies.allwomenstalk.com/great-women-in-show-business/)
-- [7 Celebrity Cookbooks to Own ...](https://eatial.com/celebrity-cookbooks-to-own/)
+- [8 Notorious Women](https://celebs.allwomenstalk.com/8-notorious-women/)
+- [8 Surprisingly Good Books by Celebrities](https://celebs.allwomenstalk.com/surprisingly-good-books-by-celebrities/)
+- [10 Influential Women Throughout History](https://lifestyle.allwomenstalk.com/influential-women-throughout-history/)
+- [10 Best Cook-Books](https://allwomenstalk.com/10-best-cook-books/)
+- [10 Diet Books I Love](https://allwomenstalk.com/10-diet-books-i-love/)
+- [10 Cookbooks I Absolutely Love](https://allwomenstalk.com/10-cookbooks-i-absolutely-love/)
+- [8 Fantastic Children's Authors](https://allwomenstalk.com/8-fantastic-childrens-authors/)
+- [8 Celebrity Books Worth Reading](https://allwomenstalk.com/8-celebrity-books-worth-reading/)
+- [7 Extraordinary Women Who Changed the World](https://celebs.allwomenstalk.com/extraordinary-women-who-changed-the-world/)
+- [10 Autumn Cookbooks You Must Read](https://food.allwomenstalk.com/autumn-cookbooks-you-must-read/)
+- [8 Great Women in Show Business](https://movies.allwomenstalk.com/great-women-in-show-business/)
+- [7 Celebrity Cookbooks to Own](https://eatial.com/celebrity-cookbooks-to-own/)
 
 ## Site Information
 

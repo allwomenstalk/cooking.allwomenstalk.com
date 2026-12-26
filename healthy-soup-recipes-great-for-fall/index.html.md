@@ -1,12 +1,12 @@
 ---
-title: "5 Healthy Soup Recipes Great for Fall ..."
+title: "5 Healthy Soup Recipes Great for Fall"
 description: "If you live in the states then you might have heard about the crazy Halloween snow storm the Northeast experienced last weekend, Winter is here and it's…"
 url: "https://cooking.allwomenstalk.com/healthy-soup-recipes-great-for-fall/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 5 Healthy Soup Recipes Great for Fall ...
+# 5 Healthy Soup Recipes Great for Fall
 
 If you live in the states then you might have heard about the crazy Halloween snow storm the Northeast experienced last weekend, Winter is here and it's knocking on the door of **Fall**! So what's better on a crisp, chilly day than a warm, healthy bowl of **soup**? We are guest blogging over at [EatBreatheBlog](http://www.eatbreatheblog.com/delicious-healthy-soups/)and sharing with them our favorite **soup recipes** that will warm your heart and soul on these cold days and nights...
 Healthy Soup Recipes for Fall and Winter...
@@ -22,18 +22,18 @@ Continue to [EatBreatheBlog](http://www.eatbreatheblog.com/delicious-healthy-sou
 
 ## Related Posts
 
-- [7 Recipes Kids Can Help Make ...](https://lifestyle.allwomenstalk.com/recipes-kids-can-help-make/)
-- [does basil cause gas](https://gardening.allwomenstalk.com/great-uses-for-basil/)
-- [easy french twist long hair](https://hair.allwomenstalk.com/variations-on-a-french-twist/)
-- [6 Finger-Licking Recipes for the Grill ...](https://lifestyle.allwomenstalk.com/finger-licking-recipes-for-the-grill/)
-- [7 World Exotic Foods Every Gourmand Must Try ...](https://lifestyle.allwomenstalk.com/world-exotic-foods-every-gourmand-must-try/)
-- [7 Healthy Side Dishes to Try Today ...](https://health.allwomenstalk.com/7-healthy-side-dishes-to-try-today/)
-- [is canning worth it](https://lifestyle.allwomenstalk.com/dos-and-donts-of-home-canning/)
-- [7 Persuasive Reasons to Cook from Scratch ...](https://cooking.allwomenstalk.com/persuasive-reasons-to-cook-from-scratch/)
 - [ingredients](https://cooking.allwomenstalk.com/incredible-ingredients-for-delicious-dishes/)
+- [7 Persuasive Reasons to Cook from Scratch](https://cooking.allwomenstalk.com/persuasive-reasons-to-cook-from-scratch/)
+- [easy french twist long hair](https://hair.allwomenstalk.com/variations-on-a-french-twist/)
+- [does basil cause gas](https://gardening.allwomenstalk.com/great-uses-for-basil/)
 - [recipes for an upset stomach](https://health.allwomenstalk.com/7-recipes-to-soothe-a-stomach-upset/)
-- [7 Awesome Summer Soups for the Soul ...](https://cooking.allwomenstalk.com/7-awesome-summer-soups-for-the-soul/)
-- [10 Healthy Diet Foods for Fall ...](https://diet.allwomenstalk.com/healthy-diet-foods-for-fall/)
+- [7 Healthy Side Dishes to Try Today](https://health.allwomenstalk.com/7-healthy-side-dishes-to-try-today/)
+- [7 World Exotic Foods Every Gourmand Must Try](https://lifestyle.allwomenstalk.com/world-exotic-foods-every-gourmand-must-try/)
+- [is canning worth it](https://lifestyle.allwomenstalk.com/dos-and-donts-of-home-canning/)
+- [7 Recipes Kids Can Help Make](https://lifestyle.allwomenstalk.com/recipes-kids-can-help-make/)
+- [6 Finger-Licking Recipes for the Grill](https://lifestyle.allwomenstalk.com/finger-licking-recipes-for-the-grill/)
+- [7 Awesome Summer Soups for the Soul](https://cooking.allwomenstalk.com/7-awesome-summer-soups-for-the-soul/)
+- [10 Healthy Diet Foods for Fall](https://diet.allwomenstalk.com/healthy-diet-foods-for-fall/)
 
 ## Site Information
 

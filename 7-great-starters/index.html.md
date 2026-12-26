@@ -1,12 +1,12 @@
 ---
-title: "7 Great Starters ..."
-description: "Refreshing Mint, Lime and Melon Salad; Tomato Bruschetta; Sesame Salmon Crostini; Pan Fried Prawns and Salsa Verde; Tomato, Bacon and Goat’s Cheese Tartlets"
+title: "7 Great Starters"
+description: "I love to cook and doing dinner for my friends is a real favourite activity but while I’m great with mains and desserts, I often struggle to think of…"
 url: "https://cooking.allwomenstalk.com/7-great-starters/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Great Starters ...
+# 7 Great Starters
 
 I love to cook and doing dinner for my friends is a real favourite activity but while I’m great with mains and desserts, I often struggle to think of good starting dishes. To me, the first course shouldn’t be too filling, should quite easy to make, and should taste delicious. I’ve gone through my recipe collection and made a list of 7 great starters to help all of you out there who might have the same creative block as me
 
@@ -44,18 +44,18 @@ Top Photo Credit: [*Zoha.N](https://www.flickr.com/photos/benetton/3687183792/)
 
 ## Related Posts
 
-- [healthy recipes for two](https://food.allwomenstalk.com/delicious-healthy-recipes-for-two/)
+- [10 Healthy Dinner Ideas](https://cooking.allwomenstalk.com/healthy-dinner-ideas-2/)
 - [gordon ramsay croissant breakfast](https://cooking.allwomenstalk.com/delicious-croissant-recipes-to-try/)
-- [easy crockpot recipes few ingredients](https://cooking.allwomenstalk.com/easy-delicious-crockpot-recipes/)
+- [9 Delicious Meals You Can Easily Freeze](https://cooking.allwomenstalk.com/delicious-meals-you-can-easily-freeze/)
+- [healthy recipes for two](https://food.allwomenstalk.com/delicious-healthy-recipes-for-two/)
 - [avocado salads 7 ways](https://cooking.allwomenstalk.com/avocado-salad-recipes/)
+- [10 Quick & Easy Homemade Dinners](https://eatial.com/10-quick-easy-homemade-dinners/)
+- [Top 8 Breakfast Dishes](https://cooking.allwomenstalk.com/top-8-breakfast-dishes/)
+- [7 Delicious Pasta Recipes](https://eatial.com/7-delicious-pasta-recipes/)
+- [easy crockpot recipes few ingredients](https://cooking.allwomenstalk.com/easy-delicious-crockpot-recipes/)
 - [beginner vegetarian recipes](https://food.allwomenstalk.com/scrumptious-recipes-for-beginner-vegetarians/)
-- [9 Delicious Meals You Can Easily Freeze ...](https://cooking.allwomenstalk.com/delicious-meals-you-can-easily-freeze/)
-- [10 Healthy Dinner Ideas ...](https://cooking.allwomenstalk.com/healthy-dinner-ideas-2/)
-- [7 Delicious Pasta Recipes ...](https://eatial.com/7-delicious-pasta-recipes/)
-- [Top 8 Breakfast Dishes ...](https://cooking.allwomenstalk.com/top-8-breakfast-dishes/)
-- [10 Quick & Easy Homemade Dinners ...](https://eatial.com/10-quick-easy-homemade-dinners/)
-- [7 Must Have Things in Your Fridge ...](https://cooking.allwomenstalk.com/7-must-have-things-in-your-fridge/)
-- [7 Quick and Healthy Dinners ...](https://food.allwomenstalk.com/quick-and-healthy-dinners/)
+- [7 Must Have Things in Your Fridge](https://cooking.allwomenstalk.com/7-must-have-things-in-your-fridge/)
+- [7 Quick and Healthy Dinners](https://food.allwomenstalk.com/quick-and-healthy-dinners/)
 
 ## Site Information
 

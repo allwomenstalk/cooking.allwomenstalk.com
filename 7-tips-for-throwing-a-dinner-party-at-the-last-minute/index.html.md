@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Throwing a Dinner Party at the Last Minute ..."
-description: "Take a Look around; Plan the Menu; Use What You've Got; Shop 'til You Drop; Spot Checking"
+title: "7 Tips for Throwing a Dinner Party at the Last Minute"
+description: "Dinner parties are tons of fun, but they typically take a lot of work."
 url: "https://cooking.allwomenstalk.com/7-tips-for-throwing-a-dinner-party-at-the-last-minute/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 7 Tips for Throwing a Dinner Party at the Last Minute ...
+# 7 Tips for Throwing a Dinner Party at the Last Minute
 
 Dinner parties are tons of fun, but they typically take a lot of work. You have to plan and purchase and plan some more, clean and decorate and set the mood as well as the table. You would think that throwing a spur of the moment dinner party is doomed to fail, right? Not so! All you have to do is follow these simple tips for throwing a dinner party at the last minute, and you'll have a stellar party on your hands.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [Dimpleicious](https://www.flickr.com/photos/dimpleicious/3399
 
 ## Related Posts
 
-- [5 Tips on Getting Misteltoe ...](https://gardening.allwomenstalk.com/5-tips-on-getting-misteltoe/)
-- [5 Tips on Making the Right Pumpkin ...](https://gardening.allwomenstalk.com/5-tips-on-making-the-right-pumpkin/)
-- [10 Tips for Setting a Lovely Table ...](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
-- [5 Tips on Raising Ducks ...](https://gardening.allwomenstalk.com/5-tips-on-raising-ducks/)
 - [bbq for beginners](https://cooking.allwomenstalk.com/tips-for-the-barbecue-beginner/)
-- [5 Tips on Raising Rabbits ...](https://gardening.allwomenstalk.com/5-tips-on-raising-rabbits/)
-- [care for koi](https://gardening.allwomenstalk.com/5-tips-on-caring-for-koi/)
-- [5 Tips on Having a Bird Feeder ...](https://gardening.allwomenstalk.com/5-tips-on-having-a-bird-feeder/)
+- [10 Tips for Setting a Lovely Table](https://cooking.allwomenstalk.com/tips-for-setting-a-lovely-table/)
 - [chasing bugs](https://gardening.allwomenstalk.com/5-tips-on-chasing-bugs-away/)
+- [5 Tips on Having a Bird Feeder](https://gardening.allwomenstalk.com/5-tips-on-having-a-bird-feeder/)
 - [photographing butterflies](https://gardening.allwomenstalk.com/5-tips-on-photographing-butterflies/)
-- [7 Quick Recipes for Unexpected House Guests ...](https://cooking.allwomenstalk.com/7-quick-recipes-for-unexpected-house-guests/)
-- [8 Delicious and Easy to Make Appetizers to Serve a...](https://thecrepescafe.com/delicious-and-easy-to-make-appetizers-to-serve-at-your-holiday-parties/)
+- [5 Tips on Getting Misteltoe](https://gardening.allwomenstalk.com/5-tips-on-getting-misteltoe/)
+- [care for koi](https://gardening.allwomenstalk.com/5-tips-on-caring-for-koi/)
+- [5 Tips on Making the Right Pumpkin](https://gardening.allwomenstalk.com/5-tips-on-making-the-right-pumpkin/)
+- [5 Tips on Raising Ducks](https://gardening.allwomenstalk.com/5-tips-on-raising-ducks/)
+- [5 Tips on Raising Rabbits](https://gardening.allwomenstalk.com/5-tips-on-raising-rabbits/)
+- [7 Quick Recipes for Unexpected House Guests](https://cooking.allwomenstalk.com/7-quick-recipes-for-unexpected-house-guests/)
+- [8 Delicious and Easy to Make Appetizers to Serve at Your Holiday Parties](https://thecrepescafe.com/delicious-and-easy-to-make-appetizers-to-serve-at-your-holiday-parties/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Great Lunch Ideas ..."
-description: "American Favorite; It’s All Greek to Me; Cocktail Hour; Super Soup; Skinheads on a Raft"
+title: "10 Great Lunch Ideas"
+description: "A soggy sandwich is such a boring lunch."
 url: "https://cooking.allwomenstalk.com/great-lunch-ideas/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 10 Great Lunch Ideas ...
+# 10 Great Lunch Ideas
 
 A soggy sandwich is such a boring lunch. Ideally a lunch should be about 450-500 calories, which is hefty enough to satisfy your appetite but light enough to avoid overloading your digestion. That can lead to afternoon fatigue, which can lead to sugar cravings. Here are 10 great lunch ideas suitable for all kinds of days -- at home, in the office or out and about.
 
@@ -54,18 +54,18 @@ You should always make time to eat midway through your day and with these great 
 
 ## Related Posts
 
-- [ingredients](https://cooking.allwomenstalk.com/incredible-ingredients-for-delicious-dishes/)
-- [casual fine dining meals](https://food.allwomenstalk.com/restaurant-tips-for-fine-dining-at-home/)
 - [cooking couple goals in kitchen](https://cooking.allwomenstalk.com/cooking-tips-super-solutions-for-the-hopeless-cook/)
-- [5 Healthy Soup Recipes Great for Fall ...](https://cooking.allwomenstalk.com/healthy-soup-recipes-great-for-fall/)
 - [scrumptious cat food](https://food.allwomenstalk.com/scrumptious-minute-meals/)
+- [appetizingly](https://food.allwomenstalk.com/appetizingly-spicy-curry-recipes/)
+- [casual fine dining meals](https://food.allwomenstalk.com/restaurant-tips-for-fine-dining-at-home/)
 - [homemade snacks for movie night](https://cooking.allwomenstalk.com/8-easy-recipes-for-movie-night/)
+- [bird forbidden to eat in france](https://cooking.allwomenstalk.com/7-most-exotic-delicacies-in-the-world/)
 - [loreal paris color riche le bottomless](https://cooking.allwomenstalk.com/7-delicious-easter-meal-ideas/)
 - [why is it called a sandwich](https://cooking.allwomenstalk.com/weird-sandwiches/)
-- [bird forbidden to eat in france](https://cooking.allwomenstalk.com/7-most-exotic-delicacies-in-the-world/)
-- [appetizingly](https://food.allwomenstalk.com/appetizingly-spicy-curry-recipes/)
-- [7 Kids' Lunch Ideas Your Child Will Love ...](https://parenting.allwomenstalk.com/kids-lunch-ideas-your-child-will-love/)
-- [10 Healthy Dinner Ideas ...](https://cooking.allwomenstalk.com/healthy-dinner-ideas-2/)
+- [5 Healthy Soup Recipes Great for Fall](https://cooking.allwomenstalk.com/healthy-soup-recipes-great-for-fall/)
+- [ingredients](https://cooking.allwomenstalk.com/incredible-ingredients-for-delicious-dishes/)
+- [7 Kids' Lunch Ideas Your Child Will Love](https://parenting.allwomenstalk.com/kids-lunch-ideas-your-child-will-love/)
+- [10 Healthy Dinner Ideas](https://cooking.allwomenstalk.com/healthy-dinner-ideas-2/)
 
 ## Site Information
 

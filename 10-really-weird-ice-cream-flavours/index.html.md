@@ -1,12 +1,12 @@
 ---
-title: "10 Really Weird Ice Cream Flavours ..."
-description: "Cheese Ice Cream; Octopus Ice Cream; Spaghetti and Cheese Ice Cream; Caviar Ice Cream; Cold Sweat Ice Cream"
+title: "10 Really Weird Ice Cream Flavours"
+description: "It seems that nothing is sacred from chefs these days."
 url: "https://cooking.allwomenstalk.com/10-really-weird-ice-cream-flavours/"
 category: "cooking"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 10 Really Weird Ice Cream Flavours ...
+# 10 Really Weird Ice Cream Flavours
 
 It seems that nothing is sacred from chefs these days. I’m all for using the most that our environment offers in the way of foodstuffs but sometimes their experiments are just mad and when they mess about with my idea of ice cream I need a scoop just to cool me off. Here’s just a few whacky flavours that are not only the result of chefs acting as mad professors but also international dishes that may have been around for ages.
 
@@ -56,18 +56,18 @@ Top Photo Credit: [BaLLYoOo](https://www.flickr.com/photos/ballyooo/2541800868/)
 
 ## Related Posts
 
-- [9 of the Craziest Desserts ...](https://thecrepescafe.com/9-of-the-craziest-desserts/)
-- [8 of My Favorite Ice Cream Flavors ...](https://cooking.allwomenstalk.com/8-of-my-favorite-ice-cream-flavors/)
-- [8 Unusual Pizza Toppings ...](https://cooking.allwomenstalk.com/8-unusual-pizza-toppings/)
-- [9 Bizarre Beverages ...](https://cooking.allwomenstalk.com/bizarre-beverages/)
-- [8 Delicious Things You Could do with Vanilla Ice C...](https://food.allwomenstalk.com/delicious-things-you-could-do-with-vanilla-ice-cream/)
-- [7 Unique Cookie Flavor Combinations ...](https://allwomenstalk.com/7-unique-cookie-flavor-combinations/)
-- [8 Cute Ice Cream-Inspired Items ...](https://thecrepescafe.com/cute-ice-cream-inspired-items/)
-- [9 Top Places for Ice Cream in America ...](https://travel.allwomenstalk.com/top-places-for-ice-cream-in-america/)
-- [7 Delicious Cupcake Flavors to Indulge in ...](https://food.allwomenstalk.com/delicious-cupcake-flavors-to-indulge-in/)
-- [8 Weirdest Chocolate Covered Treats ...](https://food.allwomenstalk.com/weirdest-chocolate-covered-treats/)
-- [9 Coffee Flavors to Try ...](https://food.allwomenstalk.com/coffee-flavors-to-try/)
-- [10 Creative Smoothie Recipes ...](https://food.allwomenstalk.com/creative-smoothie-recipes/)
+- [9 of the Craziest Desserts](https://thecrepescafe.com/9-of-the-craziest-desserts/)
+- [8 of My Favorite Ice Cream Flavors](https://cooking.allwomenstalk.com/8-of-my-favorite-ice-cream-flavors/)
+- [8 Unusual Pizza Toppings](https://cooking.allwomenstalk.com/8-unusual-pizza-toppings/)
+- [9 Bizarre Beverages](https://cooking.allwomenstalk.com/bizarre-beverages/)
+- [8 Delicious Things You Could do with Vanilla Ice Cream](https://food.allwomenstalk.com/delicious-things-you-could-do-with-vanilla-ice-cream/)
+- [7 Unique Cookie Flavor Combinations](https://allwomenstalk.com/7-unique-cookie-flavor-combinations/)
+- [8 Cute Ice Cream-Inspired Items](https://thecrepescafe.com/cute-ice-cream-inspired-items/)
+- [9 Top Places for Ice Cream in America](https://travel.allwomenstalk.com/top-places-for-ice-cream-in-america/)
+- [7 Delicious Cupcake Flavors to Indulge in](https://food.allwomenstalk.com/delicious-cupcake-flavors-to-indulge-in/)
+- [8 Weirdest Chocolate Covered Treats](https://food.allwomenstalk.com/weirdest-chocolate-covered-treats/)
+- [9 Coffee Flavors to Try](https://food.allwomenstalk.com/coffee-flavors-to-try/)
+- [10 Creative Smoothie Recipes](https://food.allwomenstalk.com/creative-smoothie-recipes/)
 
 ## Site Information
 
